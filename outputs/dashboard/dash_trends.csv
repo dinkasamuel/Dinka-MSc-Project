@@ -1,0 +1,289 @@
+company_code,company_name,reporting_year,year_start,value,company_label,measure,unit,better_direction,period
+ANH,Anglian Water,2017-18,2017,128.15,ANH - Anglian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+ANH,Anglian Water,2018-19,2018,127.122,ANH - Anglian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+ANH,Anglian Water,2019-20,2019,131.05,ANH - Anglian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+ANH,Anglian Water,2020-21,2020,121.232,ANH - Anglian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+ANH,Anglian Water,2021-22,2021,122.465,ANH - Anglian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+ANH,Anglian Water,2022-23,2022,136.675,ANH - Anglian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+ANH,Anglian Water,2023-24,2023,143.193,ANH - Anglian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+ANH,Anglian Water,2024-25,2024,157.115,ANH - Anglian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+NES,Northumbrian Water,2017-18,2017,127.191,NES - Northumbrian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+NES,Northumbrian Water,2018-19,2018,125.823,NES - Northumbrian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+NES,Northumbrian Water,2019-20,2019,119.492,NES - Northumbrian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+NES,Northumbrian Water,2020-21,2020,129.084,NES - Northumbrian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+NES,Northumbrian Water,2021-22,2021,129.113,NES - Northumbrian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+NES,Northumbrian Water,2022-23,2022,126.44,NES - Northumbrian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+NES,Northumbrian Water,2023-24,2023,134.334,NES - Northumbrian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+NES,Northumbrian Water,2024-25,2024,151.711,NES - Northumbrian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SRN,Southern Water,2017-18,2017,174.722,SRN - Southern Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SRN,Southern Water,2018-19,2018,159.444,SRN - Southern Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SRN,Southern Water,2019-20,2019,188.408,SRN - Southern Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SRN,Southern Water,2020-21,2020,159.363,SRN - Southern Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SRN,Southern Water,2021-22,2021,217.779,SRN - Southern Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SRN,Southern Water,2022-23,2022,247.266,SRN - Southern Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SRN,Southern Water,2023-24,2023,252.662,SRN - Southern Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SRN,Southern Water,2024-25,2024,231.283,SRN - Southern Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SVE,Severn Trent Water,2017-18,2017,101.122,SVE - Severn Trent Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SVE,Severn Trent Water,2018-19,2018,97.245,SVE - Severn Trent Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SVE,Severn Trent Water,2019-20,2019,103.741,SVE - Severn Trent Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SVE,Severn Trent Water,2020-21,2020,101.172,SVE - Severn Trent Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SVE,Severn Trent Water,2021-22,2021,112.097,SVE - Severn Trent Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SVE,Severn Trent Water,2022-23,2022,107.964,SVE - Severn Trent Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SVE,Severn Trent Water,2023-24,2023,132.542,SVE - Severn Trent Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SVE,Severn Trent Water,2024-25,2024,115.334,SVE - Severn Trent Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SWB,South West Water,2017-18,2017,174.307,SWB - South West Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SWB,South West Water,2018-19,2018,166.561,SWB - South West Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SWB,South West Water,2019-20,2019,157.417,SWB - South West Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SWB,South West Water,2020-21,2020,176.957,SWB - South West Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SWB,South West Water,2021-22,2021,210.84,SWB - South West Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SWB,South West Water,2022-23,2022,240.118,SWB - South West Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SWB,South West Water,2023-24,2023,273.929,SWB - South West Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SWB,South West Water,2024-25,2024,273.496,SWB - South West Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+TMS,Thames Water,2017-18,2017,113.675,TMS - Thames Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+TMS,Thames Water,2018-19,2018,120.635,TMS - Thames Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+TMS,Thames Water,2019-20,2019,112.267,TMS - Thames Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+TMS,Thames Water,2020-21,2020,110.639,TMS - Thames Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+TMS,Thames Water,2021-22,2021,125.804,TMS - Thames Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+TMS,Thames Water,2022-23,2022,126.167,TMS - Thames Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+TMS,Thames Water,2023-24,2023,142.27,TMS - Thames Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+TMS,Thames Water,2024-25,2024,167.26,TMS - Thames Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+UUW,United Utilities,2017-18,2017,146.994,UUW - United Utilities,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+UUW,United Utilities,2018-19,2018,123.962,UUW - United Utilities,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+UUW,United Utilities,2019-20,2019,125.948,UUW - United Utilities,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+UUW,United Utilities,2020-21,2020,134.82,UUW - United Utilities,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+UUW,United Utilities,2021-22,2021,132.909,UUW - United Utilities,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+UUW,United Utilities,2022-23,2022,128.872,UUW - United Utilities,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+UUW,United Utilities,2023-24,2023,155.719,UUW - United Utilities,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+UUW,United Utilities,2024-25,2024,155.77,UUW - United Utilities,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+WSX,Wessex Water,2017-18,2017,133.197,WSX - Wessex Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+WSX,Wessex Water,2018-19,2018,130.477,WSX - Wessex Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+WSX,Wessex Water,2019-20,2019,131.761,WSX - Wessex Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+WSX,Wessex Water,2020-21,2020,133.559,WSX - Wessex Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+WSX,Wessex Water,2021-22,2021,131.58,WSX - Wessex Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+WSX,Wessex Water,2022-23,2022,131.01,WSX - Wessex Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+WSX,Wessex Water,2023-24,2023,146.328,WSX - Wessex Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+WSX,Wessex Water,2024-25,2024,156.589,WSX - Wessex Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+YKY,Yorkshire Water,2017-18,2017,121.995,YKY - Yorkshire Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+YKY,Yorkshire Water,2018-19,2018,136.405,YKY - Yorkshire Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+YKY,Yorkshire Water,2019-20,2019,131.071,YKY - Yorkshire Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+YKY,Yorkshire Water,2020-21,2020,151.299,YKY - Yorkshire Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+YKY,Yorkshire Water,2021-22,2021,147.325,YKY - Yorkshire Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+YKY,Yorkshire Water,2022-23,2022,131.174,YKY - Yorkshire Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+YKY,Yorkshire Water,2023-24,2023,157.274,YKY - Yorkshire Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+YKY,Yorkshire Water,2024-25,2024,140.313,YKY - Yorkshire Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+ANH,Anglian Water,2017-18,2017,1.32,ANH - Anglian Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+ANH,Anglian Water,2018-19,2018,0.93,ANH - Anglian Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+ANH,Anglian Water,2019-20,2019,1.06,ANH - Anglian Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+ANH,Anglian Water,2020-21,2020,1.33,ANH - Anglian Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+ANH,Anglian Water,2021-22,2021,1.73,ANH - Anglian Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+ANH,Anglian Water,2022-23,2022,1.69,ANH - Anglian Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+ANH,Anglian Water,2023-24,2023,2.27,ANH - Anglian Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+ANH,Anglian Water,2024-25,2024,1.41,ANH - Anglian Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+NES,Northumbrian Water,2017-18,2017,3.16,NES - Northumbrian Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+NES,Northumbrian Water,2018-19,2018,4.07,NES - Northumbrian Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+NES,Northumbrian Water,2019-20,2019,3.68,NES - Northumbrian Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+NES,Northumbrian Water,2020-21,2020,1.89,NES - Northumbrian Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+NES,Northumbrian Water,2021-22,2021,1.84,NES - Northumbrian Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+NES,Northumbrian Water,2022-23,2022,1.21,NES - Northumbrian Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+NES,Northumbrian Water,2023-24,2023,1.21,NES - Northumbrian Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+NES,Northumbrian Water,2024-25,2024,1.03,NES - Northumbrian Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+SRN,Southern Water,2017-18,2017,2.11,SRN - Southern Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+SRN,Southern Water,2018-19,2018,1.96,SRN - Southern Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+SRN,Southern Water,2019-20,2019,2.27,SRN - Southern Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+SRN,Southern Water,2020-21,2020,1.96,SRN - Southern Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+SRN,Southern Water,2021-22,2021,3.04,SRN - Southern Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+SRN,Southern Water,2022-23,2022,2.25,SRN - Southern Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+SRN,Southern Water,2023-24,2023,2.57,SRN - Southern Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+SRN,Southern Water,2024-25,2024,1.34,SRN - Southern Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+SVE,Severn Trent Water,2017-18,2017,1.6,SVE - Severn Trent Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+SVE,Severn Trent Water,2018-19,2018,1.89,SVE - Severn Trent Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+SVE,Severn Trent Water,2019-20,2019,2.22,SVE - Severn Trent Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+SVE,Severn Trent Water,2020-21,2020,1.86,SVE - Severn Trent Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+SVE,Severn Trent Water,2021-22,2021,1.61,SVE - Severn Trent Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+SVE,Severn Trent Water,2022-23,2022,1.65,SVE - Severn Trent Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+SVE,Severn Trent Water,2023-24,2023,1.67,SVE - Severn Trent Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+SVE,Severn Trent Water,2024-25,2024,1.52,SVE - Severn Trent Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+SWB,South West Water,2017-18,2017,1.89,SWB - South West Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+SWB,South West Water,2018-19,2018,1.23,SWB - South West Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+SWB,South West Water,2019-20,2019,2.09,SWB - South West Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+SWB,South West Water,2020-21,2020,1.36,SWB - South West Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+SWB,South West Water,2021-22,2021,0.77,SWB - South West Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+SWB,South West Water,2022-23,2022,0.64,SWB - South West Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+SWB,South West Water,2023-24,2023,0.75,SWB - South West Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+SWB,South West Water,2024-25,2024,0.69,SWB - South West Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+TMS,Thames Water,2017-18,2017,2.0,TMS - Thames Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+TMS,Thames Water,2018-19,2018,2.1,TMS - Thames Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+TMS,Thames Water,2019-20,2019,2.02,TMS - Thames Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+TMS,Thames Water,2020-21,2020,2.31,TMS - Thames Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+TMS,Thames Water,2021-22,2021,3.46,TMS - Thames Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+TMS,Thames Water,2022-23,2022,1.91,TMS - Thames Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+TMS,Thames Water,2023-24,2023,1.88,TMS - Thames Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+TMS,Thames Water,2024-25,2024,1.83,TMS - Thames Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+UUW,United Utilities,2017-18,2017,4.01,UUW - United Utilities,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+UUW,United Utilities,2018-19,2018,2.87,UUW - United Utilities,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+UUW,United Utilities,2019-20,2019,4.35,UUW - United Utilities,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+UUW,United Utilities,2020-21,2020,4.47,UUW - United Utilities,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+UUW,United Utilities,2021-22,2021,2.98,UUW - United Utilities,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+UUW,United Utilities,2022-23,2022,2.32,UUW - United Utilities,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+UUW,United Utilities,2023-24,2023,4.35,UUW - United Utilities,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+UUW,United Utilities,2024-25,2024,3.48,UUW - United Utilities,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+WSX,Wessex Water,2017-18,2017,1.23,WSX - Wessex Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+WSX,Wessex Water,2018-19,2018,1.44,WSX - Wessex Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+WSX,Wessex Water,2019-20,2019,1.18,WSX - Wessex Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+WSX,Wessex Water,2020-21,2020,1.41,WSX - Wessex Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+WSX,Wessex Water,2021-22,2021,1.43,WSX - Wessex Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+WSX,Wessex Water,2022-23,2022,1.31,WSX - Wessex Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+WSX,Wessex Water,2023-24,2023,1.56,WSX - Wessex Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+WSX,Wessex Water,2024-25,2024,1.56,WSX - Wessex Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+YKY,Yorkshire Water,2017-18,2017,7.49,YKY - Yorkshire Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+YKY,Yorkshire Water,2018-19,2018,5.8,YKY - Yorkshire Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+YKY,Yorkshire Water,2019-20,2019,4.86,YKY - Yorkshire Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+YKY,Yorkshire Water,2020-21,2020,3.34,YKY - Yorkshire Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+YKY,Yorkshire Water,2021-22,2021,2.83,YKY - Yorkshire Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+YKY,Yorkshire Water,2022-23,2022,2.67,YKY - Yorkshire Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+YKY,Yorkshire Water,2023-24,2023,2.78,YKY - Yorkshire Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+YKY,Yorkshire Water,2024-25,2024,2.21,YKY - Yorkshire Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
+ANH,Anglian Water,2017-18,2017,6.5,ANH - Anglian Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+ANH,Anglian Water,2018-19,2018,6.07,ANH - Anglian Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+ANH,Anglian Water,2019-20,2019,5.63,ANH - Anglian Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+ANH,Anglian Water,2020-21,2020,6.04,ANH - Anglian Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+ANH,Anglian Water,2021-22,2021,5.57,ANH - Anglian Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+ANH,Anglian Water,2022-23,2022,5.19,ANH - Anglian Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+ANH,Anglian Water,2023-24,2023,5.43,ANH - Anglian Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+ANH,Anglian Water,2024-25,2024,4.53,ANH - Anglian Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+NES,Northumbrian Water,2017-18,2017,18.52,NES - Northumbrian Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+NES,Northumbrian Water,2018-19,2018,9.48,NES - Northumbrian Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+NES,Northumbrian Water,2019-20,2019,9.77,NES - Northumbrian Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+NES,Northumbrian Water,2020-21,2020,9.82,NES - Northumbrian Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+NES,Northumbrian Water,2021-22,2021,8.71,NES - Northumbrian Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+NES,Northumbrian Water,2022-23,2022,9.29,NES - Northumbrian Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+NES,Northumbrian Water,2023-24,2023,8.39,NES - Northumbrian Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+NES,Northumbrian Water,2024-25,2024,7.33,NES - Northumbrian Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+SRN,Southern Water,2017-18,2017,5.79,SRN - Southern Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+SRN,Southern Water,2018-19,2018,6.03,SRN - Southern Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+SRN,Southern Water,2019-20,2019,7.77,SRN - Southern Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+SRN,Southern Water,2020-21,2020,7.91,SRN - Southern Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+SRN,Southern Water,2021-22,2021,7.87,SRN - Southern Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+SRN,Southern Water,2022-23,2022,6.18,SRN - Southern Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+SRN,Southern Water,2023-24,2023,5.85,SRN - Southern Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+SRN,Southern Water,2024-25,2024,6.19,SRN - Southern Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+SVE,Severn Trent Water,2017-18,2017,5.14,SVE - Severn Trent Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+SVE,Severn Trent Water,2018-19,2018,8.8,SVE - Severn Trent Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+SVE,Severn Trent Water,2019-20,2019,9.33,SVE - Severn Trent Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+SVE,Severn Trent Water,2020-21,2020,7.74,SVE - Severn Trent Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+SVE,Severn Trent Water,2021-22,2021,7.42,SVE - Severn Trent Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+SVE,Severn Trent Water,2022-23,2022,7.18,SVE - Severn Trent Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+SVE,Severn Trent Water,2023-24,2023,7.52,SVE - Severn Trent Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+SVE,Severn Trent Water,2024-25,2024,6.31,SVE - Severn Trent Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+SWB,South West Water,2017-18,2017,18.0,SWB - South West Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+SWB,South West Water,2018-19,2018,19.27,SWB - South West Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+SWB,South West Water,2019-20,2019,12.79,SWB - South West Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+SWB,South West Water,2020-21,2020,9.76,SWB - South West Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+SWB,South West Water,2021-22,2021,6.75,SWB - South West Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+SWB,South West Water,2022-23,2022,8.29,SWB - South West Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+SWB,South West Water,2023-24,2023,10.37,SWB - South West Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+SWB,South West Water,2024-25,2024,7.54,SWB - South West Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+TMS,Thames Water,2017-18,2017,3.89,TMS - Thames Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+TMS,Thames Water,2018-19,2018,4.05,TMS - Thames Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+TMS,Thames Water,2019-20,2019,5.9,TMS - Thames Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+TMS,Thames Water,2020-21,2020,3.96,TMS - Thames Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+TMS,Thames Water,2021-22,2021,3.78,TMS - Thames Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+TMS,Thames Water,2022-23,2022,3.55,TMS - Thames Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+TMS,Thames Water,2023-24,2023,2.64,TMS - Thames Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+TMS,Thames Water,2024-25,2024,2.38,TMS - Thames Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+UUW,United Utilities,2017-18,2017,17.2,UUW - United Utilities,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+UUW,United Utilities,2018-19,2018,15.93,UUW - United Utilities,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+UUW,United Utilities,2019-20,2019,20.42,UUW - United Utilities,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+UUW,United Utilities,2020-21,2020,14.77,UUW - United Utilities,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+UUW,United Utilities,2021-22,2021,14.01,UUW - United Utilities,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+UUW,United Utilities,2022-23,2022,14.27,UUW - United Utilities,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+UUW,United Utilities,2023-24,2023,13.01,UUW - United Utilities,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+UUW,United Utilities,2024-25,2024,12.93,UUW - United Utilities,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+WSX,Wessex Water,2017-18,2017,5.15,WSX - Wessex Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+WSX,Wessex Water,2018-19,2018,6.3,WSX - Wessex Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+WSX,Wessex Water,2019-20,2019,5.2,WSX - Wessex Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+WSX,Wessex Water,2020-21,2020,6.12,WSX - Wessex Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+WSX,Wessex Water,2021-22,2021,5.91,WSX - Wessex Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+WSX,Wessex Water,2022-23,2022,5.22,WSX - Wessex Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+WSX,Wessex Water,2023-24,2023,5.55,WSX - Wessex Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+WSX,Wessex Water,2024-25,2024,5.0,WSX - Wessex Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+YKY,Yorkshire Water,2017-18,2017,26.81,YKY - Yorkshire Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+YKY,Yorkshire Water,2018-19,2018,18.26,YKY - Yorkshire Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+YKY,Yorkshire Water,2019-20,2019,13.99,YKY - Yorkshire Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+YKY,Yorkshire Water,2020-21,2020,15.67,YKY - Yorkshire Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+YKY,Yorkshire Water,2021-22,2021,11.71,YKY - Yorkshire Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+YKY,Yorkshire Water,2022-23,2022,10.96,YKY - Yorkshire Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+YKY,Yorkshire Water,2023-24,2023,12.37,YKY - Yorkshire Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+YKY,Yorkshire Water,2024-25,2024,6.97,YKY - Yorkshire Water,Sewer collapses,"collapses per 1,000 km of sewer",Lower is better,Financial year
+ANH,Anglian Water,2017-18,2017,29.83,ANH - Anglian Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+ANH,Anglian Water,2018-19,2018,24.99,ANH - Anglian Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+ANH,Anglian Water,2019-20,2019,34.8,ANH - Anglian Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+ANH,Anglian Water,2020-21,2020,27.47,ANH - Anglian Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+ANH,Anglian Water,2021-22,2021,33.75,ANH - Anglian Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+ANH,Anglian Water,2022-23,2022,33.36,ANH - Anglian Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+ANH,Anglian Water,2023-24,2023,40.16,ANH - Anglian Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+ANH,Anglian Water,2024-25,2024,57.17,ANH - Anglian Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+NES,Northumbrian Water,2017-18,2017,16.65,NES - Northumbrian Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+NES,Northumbrian Water,2018-19,2018,12.32,NES - Northumbrian Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+NES,Northumbrian Water,2019-20,2019,15.32,NES - Northumbrian Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+NES,Northumbrian Water,2020-21,2020,14.32,NES - Northumbrian Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+NES,Northumbrian Water,2021-22,2021,22.98,NES - Northumbrian Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+NES,Northumbrian Water,2022-23,2022,19.98,NES - Northumbrian Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+NES,Northumbrian Water,2023-24,2023,32.97,NES - Northumbrian Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+NES,Northumbrian Water,2024-25,2024,38.97,NES - Northumbrian Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+SRN,Southern Water,2017-18,2017,34.99,SRN - Southern Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+SRN,Southern Water,2018-19,2018,38.01,SRN - Southern Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+SRN,Southern Water,2019-20,2019,109.24,SRN - Southern Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+SRN,Southern Water,2020-21,2020,101.19,SRN - Southern Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+SRN,Southern Water,2021-22,2021,93.63,SRN - Southern Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+SRN,Southern Water,2022-23,2022,90.11,SRN - Southern Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+SRN,Southern Water,2023-24,2023,58.9,SRN - Southern Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+SRN,Southern Water,2024-25,2024,67.71,SRN - Southern Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+SVE,Severn Trent Water,2017-18,2017,29.94,SVE - Severn Trent Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+SVE,Severn Trent Water,2018-19,2018,31.11,SVE - Severn Trent Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+SVE,Severn Trent Water,2019-20,2019,26.52,SVE - Severn Trent Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+SVE,Severn Trent Water,2020-21,2020,20.32,SVE - Severn Trent Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+SVE,Severn Trent Water,2021-22,2021,21.81,SVE - Severn Trent Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+SVE,Severn Trent Water,2022-23,2022,20.64,SVE - Severn Trent Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+SVE,Severn Trent Water,2023-24,2023,25.55,SVE - Severn Trent Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+SVE,Severn Trent Water,2024-25,2024,29.3,SVE - Severn Trent Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+SWB,South West Water,2017-18,2017,74.41,SWB - South West Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+SWB,South West Water,2018-19,2018,73.97,SWB - South West Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+SWB,South West Water,2019-20,2019,79.25,SWB - South West Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+SWB,South West Water,2020-21,2020,99.07,SWB - South West Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+SWB,South West Water,2021-22,2021,66.48,SWB - South West Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+SWB,South West Water,2022-23,2022,47.55,SWB - South West Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+SWB,South West Water,2023-24,2023,85.42,SWB - South West Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+SWB,South West Water,2024-25,2024,108.37,SWB - South West Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+TMS,Thames Water,2017-18,2017,27.8,TMS - Thames Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+TMS,Thames Water,2018-19,2018,27.25,TMS - Thames Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+TMS,Thames Water,2019-20,2019,29.82,TMS - Thames Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+TMS,Thames Water,2020-21,2020,26.79,TMS - Thames Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+TMS,Thames Water,2021-22,2021,24.87,TMS - Thames Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+TMS,Thames Water,2022-23,2022,30.37,TMS - Thames Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+TMS,Thames Water,2023-24,2023,32.12,TMS - Thames Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+TMS,Thames Water,2024-25,2024,43.13,TMS - Thames Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+UUW,United Utilities,2017-18,2017,22.11,UUW - United Utilities,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+UUW,United Utilities,2018-19,2018,23.92,UUW - United Utilities,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+UUW,United Utilities,2019-20,2019,26.77,UUW - United Utilities,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+UUW,United Utilities,2020-21,2020,18.23,UUW - United Utilities,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+UUW,United Utilities,2021-22,2021,17.71,UUW - United Utilities,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+UUW,United Utilities,2022-23,2022,16.29,UUW - United Utilities,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+UUW,United Utilities,2023-24,2023,27.93,UUW - United Utilities,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+UUW,United Utilities,2024-25,2024,44.87,UUW - United Utilities,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+WSX,Wessex Water,2017-18,2017,22.89,WSX - Wessex Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+WSX,Wessex Water,2018-19,2018,23.47,WSX - Wessex Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+WSX,Wessex Water,2019-20,2019,21.75,WSX - Wessex Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+WSX,Wessex Water,2020-21,2020,24.9,WSX - Wessex Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+WSX,Wessex Water,2021-22,2021,20.6,WSX - Wessex Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+WSX,Wessex Water,2022-23,2022,31.48,WSX - Wessex Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+WSX,Wessex Water,2023-24,2023,36.06,WSX - Wessex Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+WSX,Wessex Water,2024-25,2024,62.1,WSX - Wessex Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+YKY,Yorkshire Water,2017-18,2017,43.05,YKY - Yorkshire Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+YKY,Yorkshire Water,2018-19,2018,43.82,YKY - Yorkshire Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+YKY,Yorkshire Water,2019-20,2019,34.63,YKY - Yorkshire Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+YKY,Yorkshire Water,2020-21,2020,23.92,YKY - Yorkshire Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+YKY,Yorkshire Water,2021-22,2021,27.36,YKY - Yorkshire Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+YKY,Yorkshire Water,2022-23,2022,22.39,YKY - Yorkshire Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+YKY,Yorkshire Water,2023-24,2023,26.21,YKY - Yorkshire Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year
+YKY,Yorkshire Water,2024-25,2024,28.89,YKY - Yorkshire Water,Pollution incidents,"incidents per 10,000 km of sewer",Lower is better,Calendar year

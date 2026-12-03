@@ -1,0 +1,11 @@
+answers,check,outcome_name,unit,difference_per_10pct,ci95_low,ci95_high,p_wild_bootstrap,range_includes_zero,clear_association,plain_message,leave_one_out_min,leave_one_out_max
+RQ2,"Main: spending per property, same year",Internal sewer flooding,"incidents per 10,000 connections",0.057,-0.293,0.407,0.678,Yes,No,No clear association,-0.045,0.141
+RQ2,"Main: spending per property, same year",Sewer collapses,"collapses per 1,000 km of sewer",-0.216,-1.575,1.142,0.719,Yes,No,No clear association,-0.529,0.256
+RQ2,"Main: spending per property, same year",Pollution incidents,"incidents per 10,000 km of sewer",0.843,-4.973,6.658,0.779,Yes,No,No clear association,-1.339,2.117
+RQ3,Scaling: spending per km of sewer,Internal sewer flooding,"incidents per 10,000 connections",0.062,-0.275,0.398,0.648,Yes,No,No clear association,,
+RQ3,Scaling: spending per km of sewer,Sewer collapses,"collapses per 1,000 km of sewer",-0.196,-1.526,1.135,0.758,Yes,No,No clear association,,
+RQ3,Scaling: spending per km of sewer,Pollution incidents,"incidents per 10,000 km of sewer",0.79,-4.58,6.16,0.773,Yes,No,No clear association,,
+RQ3,Timing: spending one year earlier,Internal sewer flooding,"incidents per 10,000 connections",-0.115,-0.473,0.244,0.385,Yes,No,No clear association,,
+RQ3,Timing: spending one year earlier,Sewer collapses,"collapses per 1,000 km of sewer",-0.124,-1.036,0.789,0.654,Yes,No,No clear association,,
+RQ3,Timing: spending one year earlier,Pollution incidents,"incidents per 10,000 km of sewer",-2.121,-4.829,0.587,0.018,Yes,No,No clear association,,
+RQ3,Timing: spending two years earlier (pollution only),Pollution incidents,"incidents per 10,000 km of sewer",-0.068,-3.357,3.221,0.957,Yes,No,No clear association,,

@@ -8,3 +8,5 @@ C6 outcomes not negative,True,no negative outcome rates
 C7 every column defined,True,every column is in the data dictionary
 C8 scaled values valid,True,all scaled spending values exist and are above zero
 C7 every column defined (re-check),True,all 18 columns are in the data dictionary
+C9 raw files unchanged,True,all 8 raw Ofwat files have the same fingerprint as in A1
+C10 outputs identical to previous run (D2),True,13 output files compared; different: none
