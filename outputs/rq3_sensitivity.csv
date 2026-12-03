@@ -1,0 +1,11 @@
+check,outcome,difference_per_10pct,ci95_low,ci95_high,p_wild_bootstrap,range_includes_zero,clear_association
+"Main: spending per property, same year",flooding_per_10k_connections,0.05706171434153399,-0.29334623824117523,0.4074696669242432,0.677734375,True,False
+"Main: spending per property, same year",collapses_per_1000km,-0.21620991153944805,-1.5748230032164707,1.142403180137575,0.71875,True,False
+"Main: spending per property, same year",pollution_per_10k_km,0.8425872413892069,-4.973264048043125,6.658438530821539,0.779296875,True,False
+Scaling: spending per km of sewer,flooding_per_10k_connections,0.06175104585922861,-0.27492738482509127,0.39842947654354843,0.6484375,True,False
+Scaling: spending per km of sewer,collapses_per_1000km,-0.19572300824563887,-1.5261581430431987,1.134712126551921,0.7578125,True,False
+Scaling: spending per km of sewer,pollution_per_10k_km,0.7900584500137515,-4.580128471756121,6.160245371783624,0.7734375,True,False
+Timing: spending one year earlier,flooding_per_10k_connections,-0.11484533894309254,-0.47323227491345526,0.24354159702727016,0.384765625,True,False
+Timing: spending one year earlier,collapses_per_1000km,-0.12388986427783265,-1.036338678356848,0.7885589498011828,0.654296875,True,False
+Timing: spending one year earlier,pollution_per_10k_km,-2.120540264061637,-4.828521935988622,0.5874414078653478,0.017578125,True,False
+Timing: spending two years earlier (pollution only),pollution_per_10k_km,-0.06791544034268379,-3.3570862771764527,3.2212553964910855,0.95703125,True,False

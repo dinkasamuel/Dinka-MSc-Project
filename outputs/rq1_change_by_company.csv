@@ -1,0 +1,10 @@
+company_name,spend_per_property_gbp,flooding_per_10k_connections,collapses_per_1000km,pollution_per_10k_km
+Anglian Water,28.97,0.09,-1.97,27.34
+Northumbrian Water,24.52,-2.13,-11.19,22.32
+Southern Water,56.56,-0.77,0.4,32.72
+Severn Trent Water,14.21,-0.08,1.17,-0.64
+South West Water,99.19,-1.2,-10.46,33.96
+Thames Water,53.58,-0.17,-1.51,15.33
+United Utilities,8.78,-0.53,-4.27,22.76
+Wessex Water,23.39,0.33,-0.15,39.21
+Yorkshire Water,18.32,-5.28,-19.84,-14.16
