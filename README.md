@@ -62,3 +62,7 @@ Every notebook section starts with a blue box naming what it answers, and every 
 - Ofwat (2026) *Historical performance trends for PR24 V6.0*: the three outcomes.
 
 Full references are at the end of the notebook. Known limits: Severn Trent figures include Hafren Dyfrdwy (Wales); pollution is recorded by calendar year.
+
+## AI assistance
+
+Claude (Anthropic) was used for step-by-step guidance on code, repository setup and documentation; all analysis decisions, code execution and interpretation were reviewed and carried out by the author (see report Appendix A).
