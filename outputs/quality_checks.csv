@@ -6,3 +6,5 @@ C4 no missing values,True,0 missing values
 C5 positive spending and size,True,"spending, properties and sewer length are all above zero"
 C6 outcomes not negative,True,no negative outcome rates
 C7 every column defined,True,every column is in the data dictionary
+C8 scaled values valid,True,all scaled spending values exist and are above zero
+C7 every column defined (re-check),True,all 18 columns are in the data dictionary

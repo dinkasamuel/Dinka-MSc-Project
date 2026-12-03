@@ -13,3 +13,7 @@ properties_2yrs_earlier,Connected properties two reporting years earlier,number,
 flooding_per_10k_connections,Internal sewer flooding incidents (sewage entering homes),"incidents per 10,000 sewer connections","Ofwat Historical-performance-trends-for-PR24-V6.0.xlsx, code OUT5_01_PR24_OFWAT",Financial year (April to March)
 collapses_per_1000km,Sewer collapses,"collapses per 1,000 km of sewer","Ofwat Historical-performance-trends-for-PR24-V6.0.xlsx, code OUT5_11_PR24_OFWAT",Financial year (April to March)
 pollution_per_10k_km,Pollution incidents from the wastewater network,"incidents per 10,000 km of sewer","Ofwat Historical-performance-trends-for-PR24-V6.0.xlsx, code OUT5_05_PR24_OFWAT",Calendar year (2024-25 = January to December 2024)
+spend_per_property_gbp,Base expenditure per connected property (main spending measure),"GBP per property, 2022-23 prices",Derived: base_spend_gbp_m / properties (A5),Financial year (April to March)
+spend_per_km_sewer_gbp,"Base expenditure per km of sewer (alternative scaling, RQ3)","GBP per km, 2022-23 prices",Derived: base_spend_gbp_m / sewer_length_km (A5),Financial year (April to March)
+spend_per_property_prev_year_gbp,"Base expenditure per property in the previous year (timing check, RQ3)","GBP per property, 2022-23 prices",Derived from previous-year columns (A5),Previous financial year
+spend_per_property_2yrs_earlier_gbp,"Base expenditure per property two years earlier (pollution timing check, RQ3)","GBP per property, 2022-23 prices",Derived from two-years-earlier columns (A5),Financial year two years earlier
