@@ -27,7 +27,7 @@ Requirements are either **functional** (what the artefact does) or **non-functio
 | R06 | Estimate the expenditure–outcome association for each outcome, allowing for persistent company differences and shared annual conditions | Test the association fairly | Obj3, G1 | RQ2 | Must | R04 | One estimate per outcome | A7 |
 | R07 | Report uncertainty suitable for nine companies (CR3 small-sample correction and wild cluster bootstrap) | Avoid overconfident results | G2 | RQ2, RQ3 | Must | R06 | Every estimate has both intervals | A8 |
 | R08 | Calculate the minimum detectable effect (smallest association the data could reliably detect) for each outcome | Interpret a "no clear association" result correctly | G2 | RQ2 | Must | R07 | One minimum detectable effect per outcome | A9 |
-| R09 | Re-estimate the association under alternative conditions: base expenditure per km of sewer, one company removed at a time, expenditure lagged one year | Check the answer holds up | Obj4, G2 | RQ3 | Must | R06, R07 | Every variation is reported beside the main result | A10 |
+| R09 | Re-estimate the association under alternative conditions: base expenditure per km of sewer, one company removed at a time, expenditure lagged one year, and (pollution only) expenditure lagged two years | Check the answer holds up | Obj4, G2 | RQ3 | Must | R06, R07 | Every variation is reported beside the main result | A10 |
 | R10 | Export dashboard-ready tables from the notebook | The dashboard uses exactly the notebook's numbers | Obj5 | RQ4 | Must | R05, R08, R09 | Dashboard values match the notebook exactly | A11 |
 | R11 | Build a Power BI dashboard showing trends, associations with uncertainty, sensitivity checks, definitions and data quality | Communicate findings to non-specialists | Obj5, G3 | RQ4 | Must | R10 | Every page answers a named research question | A13 |
 
@@ -98,7 +98,8 @@ flowchart TD
 
 ## 5. Notes
 
-- **R09, per km of sewer:** depends on sewer-length data being available in the Ofwat files; to be confirmed in the notebook. If unavailable, another scaling will be substituted and recorded here.
+- **R09, per km of sewer:** confirmed on 3 December 2026. The Ofwat cost file (`PR24CA06-WW1-FD.xlsx`, column `sewerlength`) gives sewer length for every company and year.
+- **R09, two-year lag for pollution (added 3 December 2026):** pollution is reported by calendar year under financial-year labels (for example, 2024-25 = January to December 2024). This overlaps the same-labelled financial year by nine months and the previous financial year by three months. Spending two years earlier is the only financial year that ends wholly before the pollution year, so this check gives a clean "spending came first" comparison for pollution. It is reported as a sensitivity check, not a headline result.
 - **R16 (evaluation):** the dashboard is evaluated by the researcher only, with no participants, so no further ethics review is needed (the current ethics declaration covers public data only). Self-evaluation bias is reported as a limitation. A user test with participants is out of scope for now.
 
 ## References

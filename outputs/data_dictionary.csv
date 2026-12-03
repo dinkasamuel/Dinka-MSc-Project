@@ -1,0 +1,15 @@
+column,meaning,unit,source,period
+company_code,Ofwat short code for the company (standardised in A2a),text,Both Ofwat files,-
+company_name,Company name,text,Added in A3,-
+reporting_year,"Ofwat reporting year, e.g. 2017-18",text,Both Ofwat files,Financial year (April to March)
+year_start,"First calendar year of the reporting year, e.g. 2017 for 2017-18",year,Derived from reporting_year,Financial year (April to March)
+base_spend_gbp_m,"Base expenditure on wastewater network plus: running and maintaining existing sewers, pumping and treatment","GBP million, 2022-23 prices","Ofwat PR24CA06-WW1-FD.xlsx, sheet F_Outputs_prep, column modelledbase_wwnp",Financial year (April to March)
+properties,Properties connected to the sewer network,number,"Ofwat PR24CA06-WW1-FD.xlsx, sheet F_Outputs_prep, column properties",Financial year (April to March)
+sewer_length_km,Total length of sewer,km,"Ofwat PR24CA06-WW1-FD.xlsx, sheet F_Outputs_prep, column sewerlength",Financial year (April to March)
+base_spend_prev_year_gbp_m,Base expenditure in the previous reporting year,"GBP million, 2022-23 prices",Derived from base_spend_gbp_m (A3),Previous financial year
+properties_prev_year,Connected properties in the previous reporting year,number,Derived from properties (A3),Previous financial year
+base_spend_2yrs_earlier_gbp_m,Base expenditure two reporting years earlier (pollution timing check only),"GBP million, 2022-23 prices",Derived from base_spend_gbp_m (A3),Financial year two years earlier
+properties_2yrs_earlier,Connected properties two reporting years earlier,number,Derived from properties (A3),Financial year two years earlier
+flooding_per_10k_connections,Internal sewer flooding incidents (sewage entering homes),"incidents per 10,000 sewer connections","Ofwat Historical-performance-trends-for-PR24-V6.0.xlsx, code OUT5_01_PR24_OFWAT",Financial year (April to March)
+collapses_per_1000km,Sewer collapses,"collapses per 1,000 km of sewer","Ofwat Historical-performance-trends-for-PR24-V6.0.xlsx, code OUT5_11_PR24_OFWAT",Financial year (April to March)
+pollution_per_10k_km,Pollution incidents from the wastewater network,"incidents per 10,000 km of sewer","Ofwat Historical-performance-trends-for-PR24-V6.0.xlsx, code OUT5_05_PR24_OFWAT",Calendar year (2024-25 = January to December 2024)

@@ -1,0 +1,8 @@
+check,passed,detail
+C1 row count,True,72 rows (expected 9 companies x 8 years = 72)
+C2 no duplicates,True,each company-year appears once
+C3 complete grid,True,all 9 companies have all 8 years
+C4 no missing values,True,0 missing values
+C5 positive spending and size,True,"spending, properties and sewer length are all above zero"
+C6 outcomes not negative,True,no negative outcome rates
+C7 every column defined,True,every column is in the data dictionary

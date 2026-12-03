@@ -45,7 +45,7 @@ This diagram models the artefact as one process, from raw data to evaluation. Ev
 | Analysis | A7 | Estimate the association for each outcome, allowing for company and year effects | R06 | RQ2 |
 | Analysis | A8 | Compute uncertainty suitable for nine companies (CR3 and wild cluster bootstrap) | R07 | RQ2, RQ3 |
 | Analysis | A9 | Compute the minimum detectable effect | R08 | RQ2 |
-| Analysis | A10 | Sensitivity checks: per km of sewer, one company removed, one-year lag | R09 | RQ3 |
+| Analysis | A10 | Sensitivity checks: per km of sewer, one company removed, one-year lag, two-year lag (pollution only) | R09 | RQ3 |
 | Analysis | Join | Both paths meet | — | — |
 | Analysis | A11 | Export dashboard-ready tables | R10 | RQ4 |
 | Analysis | A12 | Re-run the notebook from raw data and compare outputs | R13 | All |
