@@ -66,15 +66,51 @@ Rules carried into the build (from the heuristic pre-check):
 
 ### Step 1: Create the file, apply the theme, load the data
 
-*Status: to do*
+*Status: done (3 December 2026)*
 
 1. Open Power BI Desktop → **Blank report**. **File → Save as** `dashboard/wastewater_dashboard.pbix`.
-2. **View → Themes → Browse for themes** → choose `dashboard/theme.json`.
+2. **Design → Import theme** → choose `dashboard/theme.json`. (In current Power BI Desktop, themes are on the Design tab, not View.) The page background turns light teal.
 3. **Home → Get data → Text/CSV** → load `outputs/dashboard/dash_trends.csv`. In the preview click **Transform Data** (not Load).
 4. In Power Query, check the column types: `value`, `year_start` = whole/decimal number; everything else = Text. Rename the query to `Trends`.
-5. Repeat for the other four files, naming the queries `Results`, `Detectability`, `DataDictionary`, `QualityChecks`.
+5. For the other four files use **Home → New Source → Text/CSV** inside Power Query, naming the queries `Results`, `Detectability`, `DataDictionary`, `QualityChecks`.
+   - `DataDictionary` first loaded with 19 rows because the header row was read as data. Fixed with **Home → Use First Row as Headers** (now 18 rows).
    - In `Results`, the number columns (`difference_per_10pct`, `ci95_low`, `ci95_high`, `p_wild_bootstrap`, `leave_one_out_min`, `leave_one_out_max`) must be **Decimal number**. Blank leave-one-out cells should show as `null`, not as errors.
    - In `QualityChecks`, set `passed` to **Text** so it reads True/False as words.
 6. **Close & Apply**, then save.
 
 **Check:** in Table view, `Trends` has 288 rows, `Results` 10, `Detectability` 3, `DataDictionary` 18, `QualityChecks` 11.
+
+**Result:** all five row and column counts matched. Every column type was checked in Power Query, and the estimates, 95% ranges, p-values, leave-one-out ranges and detectability values were compared by eye with the notebook outputs: all identical (first evidence for the R10 number check). Blank leave-one-out cells load as `null`.
+
+### Step 2: Page skeleton (five pages, shared header and navigation)
+
+*Status: to do. Needs Step 1.*
+
+Every page gets the same header and navigation, so a reader always knows where they are and can move anywhere in one click (Nielsen #1, #3, #4; R12).
+
+1. **Canvas:** select an empty spot on the page → **Format page → Canvas settings** → Type **16:9** (1280 × 720).
+2. **Pages:** rename *Page 1* to `Home`, then add four pages (**+** at the bottom) named exactly: `RQ1 Trends`, `RQ2 Links`, `RQ3 Checks`, `Definitions`. These names become the button labels.
+3. **Header bar** (on `Home`): **Insert → Shapes → Rectangle**. Format: position X 0, Y 0, width 1280, height 56; fill `#00796B`, transparency 0 %; border off. Alt text: *Header bar*.
+4. **Page title:** **Insert → Text box** on top of the bar (X 16, Y 8, width 900, height 40). Type the page title from the table below, Segoe UI Semibold 16, white `#FFFFFF`. Turn the text box background off.
+5. **Tag line:** another text box at the right of the bar (X 1000, Y 14, width 264, height 28). Type the tag from the table, Segoe UI 10, white text, background on, colour `#004D40`. Alt text: *Traceability tag: RQ, objective, requirement and UML step*.
+6. **Navigation:** **Insert → Buttons → Navigator → Page navigator**. Position X 16, Y 64, width 760, height 32. Format → **Style**:
+   - **State: Default:** fill white `#FFFFFF`; text `#1F1F1F`, Segoe UI 11; border on, `#00796B`, width 1.
+   - **State: Selected:** fill `#004D40`; text white, **bold and underlined** (so the current page is not shown by colour alone, R15).
+   - **State: On hover:** fill `#E0F7FA`.
+   - Alt text: *Page navigation*.
+7. **Copy to every page:** select the bar, both text boxes and the navigator (Ctrl+click) → Ctrl+C → go to each other page → Ctrl+V (they keep their positions). Then edit the title and tag text on each page.
+8. **Tab order:** **View → Selection** → *Tab order* tab. Put the order as: title, tag, navigator, then the page's content (added in later steps). Save.
+
+| Page | Title text | Tag text |
+|---|---|---|
+| Home | Wastewater base spending and operational outcomes | RQ4 · Obj5 · R11 · A13 |
+| RQ1 Trends | RQ1: How have spending and outcomes changed? | RQ1 · Obj2 · R05 · A13 |
+| RQ2 Links | RQ2: Is spending linked with outcomes? | RQ2 · Obj3 · R06–R08 · A13 |
+| RQ3 Checks | RQ3: Does the answer hold up? | RQ3 · Obj4 · R09 · A13 |
+| Definitions | Definitions and data quality | Obj1 · Obj6 · R03 · R13 · A13 |
+
+**Check:**
+- Five pages, in the order above.
+- Clicking each navigator button opens that page, and the current page's button is dark teal, bold and underlined.
+- Header, title, tag and navigator sit in exactly the same place on every page (flick between pages: nothing should jump).
+- Every shape, text box and the navigator has alt text.
