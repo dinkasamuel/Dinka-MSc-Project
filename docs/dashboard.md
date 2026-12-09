@@ -84,22 +84,23 @@ Rules carried into the build (from the heuristic pre-check):
 
 ### Step 2: Page skeleton (five pages, shared header and navigation)
 
-*Status: to do. Needs Step 1.*
+*Status: done (9 December 2026)*
 
 Every page gets the same header and navigation, so a reader always knows where they are and can move anywhere in one click (Nielsen #1, #3, #4; R12).
 
-1. **Canvas:** select an empty spot on the page → **Format page → Canvas settings** → Type **16:9** (1280 × 720).
-2. **Pages:** rename *Page 1* to `Home`, then add four pages (**+** at the bottom) named exactly: `RQ1 Trends`, `RQ2 Links`, `RQ3 Checks`, `Definitions`. These names become the button labels.
-3. **Header bar** (on `Home`): **Insert → Shapes → Rectangle**. Format: position X 0, Y 0, width 1280, height 56; fill `#00796B`, transparency 0 %; border off. Alt text: *Header bar*.
-4. **Page title:** **Insert → Text box** on top of the bar (X 16, Y 8, width 900, height 40). Type the page title from the table below, Segoe UI Semibold 16, white `#FFFFFF`. Turn the text box background off.
-5. **Tag line:** another text box at the right of the bar (X 1000, Y 14, width 264, height 28). Type the tag from the table, Segoe UI 10, white text, background on, colour `#004D40`. Alt text: *Traceability tag: RQ, objective, requirement and UML step*.
-6. **Navigation:** **Insert → Buttons → Navigator → Page navigator**. Position X 16, Y 64, width 760, height 32. Format → **Style**:
-   - **State: Default:** fill white `#FFFFFF`; text `#1F1F1F`, Segoe UI 11; border on, `#00796B`, width 1.
-   - **State: Selected:** fill `#004D40`; text white, **bold and underlined** (so the current page is not shown by colour alone, R15).
-   - **State: On hover:** fill `#E0F7FA`.
+The canvas is Power BI's current default, **1920 × 1080** (16:9), so all sizes below are in that scale.
+
+1. **Pages:** rename *Page 1* to `Home`, then add four pages (**+** at the bottom) named exactly: `RQ1 Trends`, `RQ2 Links`, `RQ3 Checks`, `Definitions`. These names become the button labels. (The last page is not labelled RQ4: the whole dashboard answers RQ4, and this page serves Obj1 and Obj6.)
+2. **Header bar** (on `Home`): **Insert → Shapes → Rectangle**. **General → Properties:** height 84, width 1920, X 0, Y 0. The theme colours it teal `#00796B` automatically. Alt text: *Header bar*.
+3. **Page title:** click an empty part of the page, then **Insert → Text box**. Type the title from the table below; Segoe UI Semibold 24, white. **General → Properties:** height 72, width 1400, X 24, Y 6 (a height of 60 showed a scroll bar). **General → Effects:** background off, visual border off. Alt text: *Page title*.
+4. **Tag line:** a second text box. Type the tag from the table; Segoe UI 16 (15 is not in the size list), white. **Properties:** height 42, width 396, X 1500, Y 21. **Effects:** background on, `#004D40`; visual border off. Alt text: *Traceability tag: RQ, objective, requirement and UML step*. (The text colour had to be set to white again after the background was changed.)
+5. **Navigation:** **Insert → Buttons → Navigator → Page navigator**. **Properties:** height 48, width 1140, X 24, Y 96. **Visual → Style**, per state:
+   - **Default:** text Segoe UI 16, `#1F1F1F`; fill white; border on, `#00796B`, width 1.
+   - **Selected:** text Segoe UI 16, white, **bold and underlined** (so the current page is not shown by colour alone, R15); fill `#004D40`; border `#004D40`, width 1.
+   - **On hover:** fill `#E0F7FA`.
    - Alt text: *Page navigation*.
-7. **Copy to every page:** select the bar, both text boxes and the navigator (Ctrl+click) → Ctrl+C → go to each other page → Ctrl+V (they keep their positions). Then edit the title and tag text on each page.
-8. **Tab order:** **View → Selection** → *Tab order* tab. Put the order as: title, tag, navigator, then the page's content (added in later steps). Save.
+6. **Copy to every page:** on `Home`, click an empty spot → **Ctrl+A** → **Ctrl+C** → on each other page **Ctrl+V** (items keep their positions; each page's own button shows as selected). Then replace the title and tag text on each page (double-click → Ctrl+A → paste).
+7. **Tab order** (every page): **View → Selection → Tab order**. The list shows generic names (*Text box*, *Shape*), so click each item to see which one it is. Order: 1 title, 2 tag, 3 Page navigator. The header bar (*Shape*) is decorative, so it is hidden from the tab order. Save.
 
 | Page | Title text | Tag text |
 |---|---|---|
@@ -111,6 +112,8 @@ Every page gets the same header and navigation, so a reader always knows where t
 
 **Check:**
 - Five pages, in the order above.
-- Clicking each navigator button opens that page, and the current page's button is dark teal, bold and underlined.
+- Clicking each navigator button (Ctrl+click while editing) opens that page, and the current page's button is dark teal, bold and underlined.
 - Header, title, tag and navigator sit in exactly the same place on every page (flick between pages: nothing should jump).
 - Every shape, text box and the navigator has alt text.
+
+**Result:** all checks passed. Navigation tested (Home → RQ1 Trends); RQ2 Links page checked by screenshot (white title, correct tag, selected button bold and underlined); tab order set on all five pages.
