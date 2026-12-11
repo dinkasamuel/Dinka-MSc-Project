@@ -117,3 +117,47 @@ The canvas is Power BI's current default, **1920 × 1080** (16:9), so all sizes 
 - Every shape, text box and the navigator has alt text.
 
 **Result:** all checks passed. Navigation tested (Home → RQ1 Trends); RQ2 Links page checked by screenshot (white title, correct tag, selected button bold and underlined); tab order set on all five pages.
+
+### Step 3: Home page content
+
+*Status: done (11 December 2026)*
+
+The Home page tells a first-time reader what the dashboard asks, what it found, how to read the charts and what the limits are (R11, R14; Nielsen #2, #6, #10). To keep to R10 (no numbers typed into Power BI), the key messages are written in words; the exact numbers appear on the RQ pages, drawn from the notebook's tables.
+
+All items are text boxes on `Home`, below the navigation. Text is Segoe UI 16, `#1F1F1F`; headings Segoe UI Semibold 18, `#004D40`. White background and grey card border come from the theme.
+
+| Piece | Item | Height | Width | X | Y | Alt text |
+|---|---|---|---|---|---|---|
+| 1 | Introduction | 120 | 1872 | 24 | 168 | Introduction: what this dashboard asks |
+| 2 | Message card: trends | 300 | 450 | 24 | 312 | Key message 1: trends (RQ1) |
+| 3 | Message card: links | 300 | 450 | 498 | 312 | Key message 2: no clear association (RQ2) |
+| 4 | Message card: detectability | 300 | 450 | 972 | 312 | Key message 3: what the data could detect (RQ2) |
+| 5 | Message card: checks | 300 | 450 | 1446 | 312 | Key message 4: the result holds up (RQ3) |
+| 6 | How to read the charts | 400 | 924 | 24 | 636 | How to read the charts |
+| 7 | Limits of this evidence | 400 | 924 | 972 | 636 | Limits of this evidence |
+
+**Text for each piece**
+
+1. **Introduction:** *This dashboard asks whether wastewater network-plus base spending is linked with three operational outcomes (internal sewer flooding, sewer collapses and pollution incidents) for England's nine water and sewerage companies, 2017-18 to 2024-25. Data: Ofwat. Every number comes from the reproducible analysis notebook.*
+2. **How have spending and outcomes changed? (RQ1)** *Base spending per property rose at every company. Internal flooding and sewer collapses fell at most companies; pollution incidents rose at most.* → See RQ1 Trends
+3. **Is spending linked with outcomes? (RQ2)** *After allowing for company differences and shared yearly conditions, there is no clear association between spending and any of the three outcomes.* → See RQ2 Links
+4. **What could the data detect? (RQ2)** *Only large links could be reliably detected. Large links are ruled out; smaller ones can't be detected with nine companies.* → See RQ2 Links
+5. **Does the answer hold up? (RQ3)** *Yes. The result is the same when spending is measured per km of sewer, when any one company is left out, and when spending is taken one or two years earlier.* → See RQ3 Checks
+6. **How to read the charts:**
+   - Lower is better for all three outcomes.
+   - Spending is per property, in 2022-23 prices.
+   - On the RQ2 and RQ3 pages, the dot is the estimate and the bar is its 95% range. If the bar crosses the zero line, there is no clear association.
+7. **Limits of this evidence:**
+   - These are associations, not causes.
+   - Nine companies over eight years is a small sample, so only large links can be detected.
+   - Severn Trent figures include Hafren Dyfrdwy (Wales).
+   - Pollution incidents are recorded by calendar year; the other measures by financial year.
+
+**How it was built**
+- Set each box's size and position (**General → Properties**) before typing, because the text toolbar covers a new box.
+- Cards 2–4 and the two bottom boxes were made by copying the previous box (click its **edge**, not the text, then Ctrl+C / Ctrl+V) and replacing the text; the copy keeps the formatting.
+- Headings: Segoe UI Semibold 18, `#004D40`. Body: Segoe UI 16, `#1F1F1F`. The two bottom boxes use bullet lists.
+- In **View → Selection → Layer order**, every item was renamed (Page title, Tag, Introduction, Card 1 trends, Card 2 links, Card 3 detect, Card 4 checks, How to read, Limits, Header bar) so the tab order can be read.
+- **Tab order:** Page title, Tag, Page navigator, Introduction, Card 1–4, How to read, Limits. Header bar hidden.
+
+**Result:** all seven boxes in place with their text fitting and alt text added; tab order follows reading order (top to bottom, left to right). Possible tidy-up for the evaluation: the two bottom boxes have spare space.
