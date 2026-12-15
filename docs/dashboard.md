@@ -118,6 +118,8 @@ The canvas is Power BI's current default, **1920 × 1080** (16:9), so all sizes 
 
 **Result:** all checks passed. Navigation tested (Home → RQ1 Trends); RQ2 Links page checked by screenshot (white title, correct tag, selected button bold and underlined); tab order set on all five pages.
 
+**Correction (15 December 2026):** a check of the saved file found that the navigator's alt text had not been saved on any page. It was added on all five pages during Step 4.
+
 ### Step 3: Home page content
 
 *Status: done (11 December 2026)*
@@ -161,3 +163,36 @@ All items are text boxes on `Home`, below the navigation. Text is Segoe UI 16, `
 - **Tab order:** Page title, Tag, Page navigator, Introduction, Card 1–4, How to read, Limits. Header bar hidden.
 
 **Result:** all seven boxes in place with their text fitting and alt text added; tab order follows reading order (top to bottom, left to right). Possible tidy-up for the evaluation: the two bottom boxes have spare space.
+
+**Correction (15 December 2026):** the Introduction's alt text was also missing from the saved file. It was added during Step 4.
+
+### Step 4: RQ1 Trends page
+
+*Status: done (15 December 2026)*
+
+Answers RQ1 (Obj2, R05): how base spending per property and the three outcomes changed for each company, 2017-18 to 2024-25. All values come from `Trends` (the notebook's `dash_trends.csv`).
+
+Design choices:
+- **One measure at a time.** The four measures have different units, so a single-select slicer makes the reader pick one; they are never plotted on the same axis.
+- **One small panel per company** (small multiples, 3 × 3) instead of nine coloured lines, so colour is not needed to tell companies apart (R15) and each company's line is easy to follow.
+- **Unit, direction and period shown as text** above the chart, read from the data for the chosen measure (Nielsen #6, recognition rather than recall).
+- **Straight lines with a marker for each year.** Power BI's smooth curves suggested values between the years that are not in the data.
+- **The vertical axis starts at 0**, so changes are not exaggerated.
+
+| Item | Visual | Fields | Height | Width | X | Y | Alt text |
+|---|---|---|---|---|---|---|---|
+| Picker label | Text box, "Choose a measure", Segoe UI Semibold 16, `#004D40`, no background or border | — | 40 | 600 | 24 | 168 | Label for the measure picker |
+| Measure picker | Slicer, tile style, single select, values size 16, slicer header off | `measure` | 64 | 1872 | 24 | 212 | Choose which measure to show |
+| Measure details | Table, values and headers size 16 | `unit`, `better_direction`, `period` (shown as Unit, Better direction, Reporting period) | 172 | 1872 | 24 | 292 | Unit, better direction and reporting period of the chosen measure |
+| Trend chart | Line chart, small multiples 3 × 3, linear lines, markers on | X: `reporting_year`; Y: `value` (shown as Value); small multiples: `company_label` | 588 | 1872 | 24 | 468 | Line chart: chosen measure by year, one panel per company |
+
+**Changes from the plan**
+- The slicer's own heading stayed tiny whatever its size setting, so it was switched off and replaced by a text box.
+- The details use a table, because the multi-row card was not available.
+- The chart title is *"Each panel is one company. Hover over a line to see exact values."* and the automatic subtitle is off.
+- The chart's sort was set to `reporting_year`, ascending (**… → Sort axis**), because the saved default was to sort by value.
+- **View → Lock objects** stops items being dragged by accident. Untick it to add or move items.
+
+**Tab order:** Page title, Tag, Page navigator, Picker label, Measure picker, Measure details, Trend chart. Header bar hidden.
+
+**Result:** checked in the saved `.pbix` file: positions, year order, tab order and starting view (opens on Home; RQ1 starts on base spending per property) are as above, and every item on all five pages has alt text. The picker was tested: the details row and all nine panels change with the chosen measure.
