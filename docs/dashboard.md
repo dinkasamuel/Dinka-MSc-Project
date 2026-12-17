@@ -58,7 +58,7 @@ Rules carried into the build (from the heuristic pre-check):
 |---|---|---|---|---|---|
 | 1 | Home: what this dashboard shows | RQ4 | RQ4 · Obj5 · R11 · A13 | Question, four key messages, how to read the charts, buttons to each page | — |
 | 2 | RQ1: How have spending and outcomes changed? | RQ1 | RQ1 · Obj2 · R05 · A13 | Measure slicer; line chart with small multiples (one panel per company); unit and "lower is better" shown as text | dash_trends |
-| 3 | RQ2: Is spending linked with outcomes? | RQ2 | RQ2 · Obj3 · R06–R08 · A13 | Difference per 10% more spending with 95% error bars and a zero line, one per outcome; detectability table | dash_results (RQ2 rows), dash_detectability |
+| 3 | RQ2: Is spending linked with outcomes? | RQ2 | RQ2 · Obj3 · R06–R08 · A13 | Difference per 10% more spending with 95% error bars and a zero line, one per outcome; result box in words, including what the data could detect | dash_results (RQ2 rows) |
 | 4 | RQ3: Does the answer hold up? | RQ3 | RQ3 · Obj4 · R09 · A13 | Same error-bar chart for every check, outcome slicer; leave-one-out range table | dash_results |
 | 5 | Definitions and data quality | Obj1, Obj6 | Obj1 · Obj6 · R03 · R13 · A13 | Data dictionary table; quality checks table (Passed written as text) | data_dictionary, quality_checks |
 
@@ -196,3 +196,44 @@ Design choices:
 **Tab order:** Page title, Tag, Page navigator, Picker label, Measure picker, Measure details, Trend chart. Header bar hidden.
 
 **Result:** checked in the saved `.pbix` file: positions, year order, tab order and starting view (opens on Home; RQ1 starts on base spending per property) are as above, and every item on all five pages has alt text. The picker was tested: the details row and all nine panels change with the chosen measure.
+
+### Step 5: RQ2 Links page
+
+*Status: done (17 December 2026)*
+
+Answers RQ2 (Obj3, R06–R08): is base spending linked with each outcome, after allowing for company differences and shared yearly conditions? Chart values come from `Results`, filtered to the rows where `answers` is RQ2.
+
+Design choices:
+- **Three separate charts, one per outcome.** The outcomes have different units and very different ranges, so on one shared axis the flooding result would be too small to see.
+- **Dot, 95% range and zero line on every chart**, so no estimate appears without its uncertainty (R14).
+- **The estimate and both ends of the range are printed on the chart**, so nothing essential depends on hovering (R15).
+- **The answer is written once, in words, in a result box** (R15).
+- **Less text than planned.** Two tables (results, and what the data could detect) were dropped because they repeated the charts and made the page too wordy (Nielsen #8). What the data could detect is now stated in words in the result box; the exact values stay in the notebook and `dash_detectability.csv`.
+
+| Item | Height | Width | X | Y | Vertical axis | Alt text |
+|---|---|---|---|---|---|---|
+| Explanation (text box) | 110 | 1872 | 24 | 168 | — | How to read the RQ2 charts |
+| Internal sewer flooding | 400 | 608 | 24 | 296 | -1 to 1 | Estimate, 95% range and result in words |
+| Sewer collapses | 400 | 608 | 656 | 296 | -2 to 2 | Same |
+| Pollution incidents | 400 | 608 | 1288 | 296 | -8 to 8 | Same |
+| Result box (text box) | 100 | 1872 | 24 | 712 | — | Result: no clear association for any outcome |
+
+**How each chart was built**
+- Line chart with one point. X: `outcome_name`; Y: `difference_per_10pct` (shown as Difference); marker size 12; X-axis off.
+- Filters on the visual: `outcome_name` is the chart's outcome, and `answers` is RQ2. Without the second filter, Power BI adds the RQ3 checks to the main result.
+- **Analytics → Error bars:** by field, upper bound `ci95_high`, lower bound `ci95_low`, relationship **Absolute**; bar width 4, `#00796B`; error labels on. **Constant line** at 0, dashed, `#4D4D4D`. Data labels on.
+- The axis range only accepted whole numbers. Each axis runs the same distance above and below zero.
+
+**Problem found and fixed:** clicking the dot on one chart filtered the other two and left them empty. **Format → Edit interactions → None** was set for all six combinations.
+
+**Tab order:** Page title, Tag, Page navigator, Explanation, three charts left to right, Result box. Header bar hidden.
+
+**Result:** checked in the saved `.pbix` file (filters, error bar fields, positions, interactions, tab order, alt text). The numbers shown match the notebook, rounded to two decimals:
+
+| Outcome | Difference | 95% range |
+|---|---|---|
+| Internal sewer flooding | 0.06 | -0.29 to 0.41 |
+| Sewer collapses | -0.22 | -1.58 to 1.14 |
+| Pollution incidents | 0.84 | -4.97 to 6.66 |
+
+**To test in the evaluation (A16):** reach and read every chart using only the keyboard. **To do:** shorten the Home page text.
