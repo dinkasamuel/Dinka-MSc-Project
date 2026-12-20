@@ -278,3 +278,21 @@ Design choices:
 | Timing: spending two years earlier | — | — | -0.07 (-3.36 to 3.22) |
 
 **To do:** give the RQ2 chart labels the same white background, so both pages match.
+
+### Step 7: Definitions page
+
+*Status: done (20 December 2026)*
+
+Supports transparency and reproducibility (Obj1, Obj6, R03, R13): what each measure means, where it comes from, and the proof that the data passed every quality check. No charts and no extra text; the table titles say what each table is (Nielsen #8, #10).
+
+| Item | Height | Width | X | Y | Source | Alt text |
+|---|---|---|---|---|---|---|
+| Data dictionary (table) | 540 | 1872 | 24 | 168 | `DataDictionary` (18 rows) | The meaning, unit, source and period of every column in the analysis data |
+| Data quality checks (table) | 332 | 1872 | 24 | 724 | `QualityChecks` (11 rows) | All 11 data checks passed, with what each one checked |
+
+- Column headings renamed for readers (for example `column` → Name in the data, `detail` → What was checked). Text size 12 with text wrap; column widths dragged so all five dictionary columns fit with no horizontal scroll bar.
+- **Problem found and fixed:** the checks sorted as text (C1, C10, C2…). An **Index** column (from 1) was added in Power Query and shown as **No.** with **Don't summarize**, and the table is sorted by it, so the checks follow the notebook's order. The index only records row position; it is not a new result (R10).
+
+**Tab order:** Page title, Tag, Page navigator, Data dictionary, Data quality checks. Header bar hidden. The report opens on Home.
+
+**Result:** checked in the saved `.pbix` file (columns, names, sort, positions, alt text, tab order, opening page).
