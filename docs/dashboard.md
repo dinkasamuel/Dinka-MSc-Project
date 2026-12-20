@@ -342,3 +342,38 @@ All five pages were built, and the Home page had become too wordy, with the same
 **Re-check after the fixes:** the text was extracted from the saved file again. All five fixes are in place. No "Change in" remains; all six subtitles read "Difference in…"; −2.12 appears twice, both times with its 95% range; and the table titles are restored. During the fixes, the RQ3 subtitles were first typed into the title box. The re-check caught this, and it was corrected.
 
 **Lesson for the evaluation (A16):** in Power BI, renaming a table or chart in the Selection pane changes its visible title. The fix was to give those items their full title text.
+
+## A15: Accessibility check (R15)
+
+*Status: done (20 December 2026). 2 issues found, fixed and re-checked; keyboard test passed.*
+
+**Rule (R15):** readable contrast, alt text on every visual, and colour never the only signal. Guided by WCAG 2.2 AA: text contrast at least 4.5:1, or 3:1 for large text and chart marks (1.4.3, 1.4.11); text alternatives (1.1.1); use of colour (1.4.1); logical focus order (2.4.3); keyboard access (2.1.1).
+
+**Method:** every visual on the five pages was read from the saved `.pbix` file: its colours, font sizes, alt text and tab order. Contrast was calculated with the WCAG formula. Keyboard use was tested by hand in Power BI Desktop.
+
+**Results from the file**
+
+| Check | Result | Evidence |
+|---|---|---|
+| Contrast, text | Pass | Lowest text pair is white on the teal header bar, 5.32:1, used only for the 24 pt page title. Body text `#1F1F1F` and black are 14.8:1 or more on the page; headings `#004D40` are 8.83:1 on the page and 9.83:1 on white. The tag (white on `#004D40`) is 9.83:1 |
+| Contrast, chart marks | Pass | Dots and bars `#00796B` on white are 5.32:1; the dashed zero line `#4D4D4D` is 8.45:1 (needs 3:1) |
+| Alt text | Pass | All 36 visible items have alt text; the 5 hidden header bars are skipped by screen readers |
+| Tab order | Pass | Every page runs title, tag, navigator, explanation, then content top to bottom and left to right; header bars hidden |
+| Colour not the only signal | Pass | Chart meaning comes from position, the zero line and printed numbers, not colour. "Lower is better" is written in every subtitle. The current page in the navigator is shown by a darker fill **and** bold underlined text. Quality checks say "True" in words |
+| Text size | **Issue** | On the six RQ2 and RQ3 charts, the estimate labels, range labels and vertical-axis numbers were left at Power BI's default size, about 9 pt. These are the page's key numbers. All other text is 12 pt or more |
+| Layout | **Issue (minor)** | The quality checks table (y 705) overlaps the bottom of the data dictionary (ends at y 708) |
+
+**Fixes and re-check**
+- **Text size:** the estimate labels and vertical-axis numbers on all six RQ2 and RQ3 charts were set to 12 pt and re-checked in the file. The range labels were already 12 pt, which is Power BI's default; this was confirmed on screen, since Power BI does not store default values in the file.
+- **Layout:** the quality checks table was moved to y 724, so it no longer overlaps the dictionary (re-checked in the file).
+
+**Keyboard test (by hand in Power BI Desktop, 20 December 2026)**
+
+| Step | Keys | Result |
+|---|---|---|
+| Move into the report page | Ctrl+F6 | Pass. A visible focus outline appears |
+| Move through the Home page | Tab | Pass. Title, tag, page buttons, introduction, RQ1, RQ2 and RQ3 cards, Limits box, in reading order; the outline is clearly visible each time |
+| Change page with the navigator | Ctrl+→, arrow keys, Ctrl+Enter | Pass. RQ2 Links opened. Enter alone does not work in Desktop; Ctrl+Enter is Desktop's edit-mode equivalent of Ctrl+click |
+| Read a chart without seeing it | Tab to the chart, Alt+Shift+F11, Esc | Pass. The chart's numbers open as a table, which is how screen-reader users read charts |
+
+**Limitation:** the test was done in Power BI Desktop by the researcher, without a screen reader or users with disabilities. The A16 evaluation includes a keyboard-only task.
