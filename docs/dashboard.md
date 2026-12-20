@@ -298,3 +298,19 @@ Supports transparency and reproducibility (Obj1, Obj6, R03, R13): what each meas
 **Tab order:** Page title, Tag, Page navigator, Data dictionary, Data quality checks. Header bar hidden. The report opens on Home.
 
 **Result:** checked in the saved `.pbix` file (columns, names, sort, positions, alt text, tab order, opening page).
+
+### Step 8: Shorter Home page
+
+*Status: done (20 December 2026)*
+
+All five pages were built, and the Home page had become too wordy, with the same messages repeated (Nielsen #8). Changes:
+
+- **"What could the data detect?" card removed.** It repeated the RQ2 card and the limits box. The three remaining cards (RQ1, RQ2, RQ3) are 608 × 170 at x 24, 656 and 1288, y 312, in line with the three charts on the RQ2 and RQ3 pages.
+- **Card text shortened** to one sentence each. The RQ3 card's alt text was corrected from "Key message 4" to "Key message 3".
+- **"How to read the charts" box removed.** The dot-and-bar explanation is already on the RQ2 and RQ3 pages, "lower is better" is in every chart subtitle, and the spending units are on the RQ1 page.
+- **"Limits of this evidence" kept as the heading**, because it states the weaknesses openly (R14). It is now three bullets (associations not causes; small sample; data notes) at 1872 × 150, x 24, y 506. A double full stop was fixed.
+- The introduction was kept unchanged.
+
+**Tab order:** Page title, Tag, Page navigator, Introduction, RQ1, RQ2 and RQ3 cards, Limits box. The report opens on Home.
+
+**Result:** checked in the saved `.pbix` file (text, sizes, alt text, tab order, opening page).
