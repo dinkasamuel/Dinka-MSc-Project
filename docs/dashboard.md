@@ -237,3 +237,44 @@ Design choices:
 | Pollution incidents | 0.84 | -4.97 to 6.66 |
 
 **To test in the evaluation (A16):** reach and read every chart using only the keyboard. **To do:** shorten the Home page text.
+
+### Step 6: RQ3 Checks page
+
+*Status: done (20 December 2026)*
+
+Answers RQ3 (Obj4, R09): does the RQ2 answer hold when spending is scaled differently, when the timing changes, and when any one company is left out? All values come from `Results`.
+
+Design choices:
+- **The three RQ2 charts were copied and reused**, with the checks along the bottom instead of one point. Each check sits beside the main result (R09), and a reader who understood RQ2 already knows how to read this page (Nielsen #4).
+- **The points are not joined by a line** (line width 0), because the checks are separate analyses, not a trend.
+- **The pollution exception is stated openly.** With spending taken one year earlier, the two uncertainty methods disagree for pollution, so the result box calls it a pattern to discuss, not a finding (notebook, A10; R14).
+- **Less text than planned.** The leave-one-out table was dropped, and the result box was cut to two lines, because the charts already show the rest (Nielsen #8). The leave-one-out check is stated in words; its exact ranges stay in the notebook and `dash_results.csv`.
+
+| Item | Height | Width | X | Y | Alt text |
+|---|---|---|---|---|---|
+| Explanation (text box) | 110 | 1872 | 24 | 168 | How to read the RQ3 charts |
+| Internal sewer flooding | 460 | 608 | 24 | 296 | Main result and two checks; every range crosses zero |
+| Sewer collapses | 460 | 608 | 656 | 296 | Same |
+| Pollution incidents | 460 | 608 | 1288 | 296 | Main result and three checks; names the one-year-earlier pattern |
+| Result box (text box) | 100 | 1872 | 24 | 776 | Result: the RQ2 answer holds under every check |
+
+**How each chart was built:** copied from RQ2. X-axis changed from `outcome_name` to `check` (X-axis shown, size 12); the `answers` filter removed so the RQ3 rows appear; `outcome_name` filter kept; sorted by `check` ascending, so the main result comes first.
+
+**Problems found and fixed:**
+- The checks were first sorted by the size of the difference, so the main result sat in the middle. They are now sorted by name.
+- Labels showed different numbers of decimal places. `difference_per_10pct`, `ci95_low` and `ci95_high` were set to 2 decimal places in the data model, which fixes every page at once.
+- Estimate labels overlapped the bar and its end labels. The charts were made taller (460), and the labels were given a white background. Line charts only offer labels above or below the point.
+- Clicking one chart filtered the others, as on RQ2. **Edit interactions → None** was set for all six combinations.
+
+**Tab order:** Page title, Tag, Page navigator, Explanation, three charts left to right, Result box. Header bar hidden.
+
+**Result:** checked in the saved `.pbix` file (filters, interactions, tab order, alt text, text formatting). Values match the notebook (A10):
+
+| Check | Flooding | Collapses | Pollution |
+|---|---|---|---|
+| Main: spending per property, same year | 0.06 (-0.29 to 0.41) | -0.22 (-1.58 to 1.14) | 0.84 (-4.97 to 6.66) |
+| Scaling: spending per km of sewer | 0.06 (-0.28 to 0.40) | -0.20 (-1.53 to 1.14) | 0.79 (-4.58 to 6.16) |
+| Timing: spending one year earlier | -0.12 (-0.47 to 0.24) | -0.12 (-1.04 to 0.79) | -2.12 (-4.83 to 0.59) |
+| Timing: spending two years earlier | — | — | -0.07 (-3.36 to 3.22) |
+
+**To do:** give the RQ2 chart labels the same white background, so both pages match.
