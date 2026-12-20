@@ -8,6 +8,8 @@ This file covers the **Evaluation lane** of the UML activity diagram ([uml.md](u
 
 The build, the wording check (A14) and the accessibility check (A15) are recorded in [dashboard.md](dashboard.md).
 
+**Planned addition:** a small evaluation with three participants, to test this self-evaluation bias, is planned in [user_evaluation_plan.md](user_evaluation_plan.md). Its results will be added here as Part 4.
+
 ## Part 1: Dashboard-versus-notebook number check (R10)
 
 *Status: issue found and fixed (20 December 2026)*
@@ -100,3 +102,40 @@ Rule used: fix every issue rated 2 or above; keep cosmetic issues (1) only with 
 | I5 Data dictionary hard to search | 2 | Fix | **Meaning** moved to the first column, and the table sorted by it (A to Z) | Checked in the saved file (column order and sort) |
 | I6 The causal caveat must be read to be found | 1 | Keep | The same sentence appears on Home, RQ2 and RQ3, so readers who skip Home still meet it | — |
 | I7 Text-editing toolbar appears during keyboard use | 1 | Keep | Power BI Desktop edit-mode behaviour that is not under the author's control; it does not occur in the published report | — |
+
+## Part 3: Nielsen's ten usability heuristics
+
+*Status: done (20 December 2026). Ratings confirmed by the researcher. Highest remaining severity is 1 (cosmetic); the one minor issue found (H1a) was fixed and re-checked.*
+
+**Method:** each heuristic (Nielsen, 1994) was checked against the whole dashboard, using the evidence from the build, the A14 and A15 checks and the task scenarios. Severity uses the same 0–4 scale as Part 2 and is the worst remaining problem for that heuristic.
+
+**Severity scale (Nielsen, 1995).** Each rating weighs three things: **frequency** (how many users will meet the problem), **impact** (how hard it is to get past) and **persistence** (whether it bothers users every time, or only once).
+
+| Rating | Meaning | Rule of thumb |
+|---|---|---|
+| 0 | Not a usability problem | No action |
+| 1 | Cosmetic | Fix only if there is spare time |
+| 2 | Minor | Low priority, but fix |
+| 3 | Major | Important; high priority |
+| 4 | Usability catastrophe | Must fix before release |
+
+| # | Heuristic | Evidence for | Problems found | Severity | Action |
+|---|---|---|---|---|---|
+| H1 | Visibility of system status | The current page is shown in the navigator by a dark fill **and** bold underlined text; every page has a title and tag; the RQ1 picker shows the chosen measure | **H1a:** the RQ1 picker keeps whatever measure was chosen when the file was last saved (now "Sewer collapses", left over from Task 2), so the opening view is not controlled | 2 | Fixed: "Base spending per property" selected and saved; checked in the saved file. Rule for future saves: return the picker to Base spending and save from Home |
+| H2 | Match between system and the real world | Plain names for outcomes, units in every subtitle, "lower is better", "associations, not causes", years written as 2017-18; "95% range" now explained (I3) | The introduction uses the regulator's terms "network-plus" and "base spending"; they are defined in the data dictionary, but not on Home | 1 | Keep: these are Ofwat's official terms, needed for accuracy, and defined on the Definitions page |
+| H3 | User control and freedom | Any page can be reached from any page; the picker can be changed at any time; clicking a chart no longer blanks the others (cross-filtering turned off) | Ctrl+click in Desktop (I1, fixed with a tip) | 1 | Fixed (I1) |
+| H4 | Consistency and standards | Same header, tag, navigator, explanation and result box on every page; RQ2 and RQ3 charts identical in size, colour, label style and 2-decimal numbers; same font sizes throughout | None remaining (heights, decimals and label backgrounds were aligned during the build) | 0 | — |
+| H5 | Error prevention | The picker allows only one measure, so units are never mixed; chart interactions are turned off; objects are locked | None | 0 | — |
+| H6 | Recognition rather than recall | Every chart page has its own "how to read" box; units are on each chart; the RQ1 measure details table repeats unit and better direction; the Home cards point to each page | The causal caveat must be read (I6, kept); long check names on the RQ3 axis wrap onto 3–5 lines | 1 | Keep (I6, reason given) |
+| H7 | Flexibility and efficiency of use | Quick answers on the Home cards; detail by hovering; full keyboard use; show-as-table (Alt+Shift+F11); page tabs and buttons both work | Ctrl+click in Desktop (I1, fixed with a tip) | 1 | Fixed (I1) |
+| H8 | Aesthetic and minimalist design | Text cut twice (RQ2 tables dropped; Home cut by about half); one result box per page; a 4-colour accessible palette | The reasons behind the pollution pattern are left out to save space (I4, kept) | 1 | Keep (I4, reason given) |
+| H9 | Help users recognise, diagnose and recover from errors | Few error states are possible: no data entry, single-select picker, no filters to clear. The Definitions page shows that all 11 data checks passed | None found | 0 | — |
+| H10 | Help and documentation | "How to read" boxes, the Limits box, the data dictionary, the quality checks, the navigation tip, and the reproducible notebook behind every number | No separate help page; the notebook is outside the dashboard | 1 | Keep: the help is placed where it is needed, which Nielsen prefers to a separate manual |
+
+## References
+
+Nielsen, J. (1994) Enhancing the explanatory power of usability heuristics. In: *Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '94)*. New York: ACM, pp. 152–158.
+
+Nielsen, J. (1995) *Severity ratings for usability problems*. Nielsen Norman Group. Available at: https://www.nngroup.com/articles/how-to-rate-the-severity-of-usability-problems/ (Accessed: 20 December 2026).
+
+Wharton, C., Rieman, J., Lewis, C. and Polson, P. (1994) The cognitive walkthrough method: a practitioner's guide. In: Nielsen, J. and Mack, R.L. (eds.) *Usability inspection methods*. New York: John Wiley & Sons, pp. 105–140.
