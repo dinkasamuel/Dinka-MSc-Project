@@ -314,3 +314,31 @@ All five pages were built, and the Home page had become too wordy, with the same
 **Tab order:** Page title, Tag, Page navigator, Introduction, RQ1, RQ2 and RQ3 cards, Limits box. The report opens on Home.
 
 **Result:** checked in the saved `.pbix` file (text, sizes, alt text, tab order, opening page).
+
+## A14: Wording and uncertainty check (R14)
+
+*Status: done (20 December 2026). 5 issues found, fixed and re-checked.*
+
+**Rule (R14):** association language only, with no causal claims, and no estimate without its 95% range.
+
+**Method:** every piece of text was extracted from the saved `.pbix` file: text boxes, chart titles and subtitles, table headings and alt text, 46 items across the five pages. The text was searched for causal words (cause, effect, impact, drive, lead to, result in, because, due to, improve, reduce, increase, prevent, influence, determine, explain, change). Then every sentence and estimate was read against the notebook's conclusions (A6–A10).
+
+**What passed**
+- No causal wording. "Causes" appears only in "associations, not causes", which is on Home, RQ2 and RQ3. "Changed" appears only in the RQ1 question, which describes trends over time and not spending.
+- Every estimate on the RQ2 and RQ3 charts is shown with its 95% range: dot, bar, and both ends labelled.
+- RQ1 shows observed values, not estimates, so it needs no ranges.
+- The wording matches the notebook: "no clear association", "a pattern to discuss, not a finding", and "only large links can be detected".
+
+**Issues found**
+
+| # | Page and item | Wording | Problem | Fix |
+|---|---|---|---|---|
+| 1 | RQ3 result box and pollution chart alt text | "(−2.12)" | An estimate without its 95% range (R14) | Add "95% range −4.83 to 0.59" |
+| 2 | RQ3 result box | "No check shows a clear association, even when any one company is left out" | Overstated. The leave-one-out check gives a spread of estimates, not a test with its own range | "…and leaving out any one company keeps every estimate small" (notebook wording) |
+| 3 | RQ2 and RQ3 chart subtitles (6) | "Change in incidents…" | "Change" can read as spending changing the outcome; the explanation box and axis say "difference" | "Difference in incidents…" |
+| 4 | Home, RQ3 card | "The result is the same under every check" | Overstated. The estimates do differ, especially pollution one year earlier | "No check changes the answer." |
+| 5 | Definitions, both tables | Title shows "Data dictionary table" and "Data quality checks table" | Not wording, but found here. Renaming items in the Selection pane replaced the visible titles | Restore the original titles |
+
+**Re-check after the fixes:** the text was extracted from the saved file again. All five fixes are in place. No "Change in" remains; all six subtitles read "Difference in…"; −2.12 appears twice, both times with its 95% range; and the table titles are restored. During the fixes, the RQ3 subtitles were first typed into the title box. The re-check caught this, and it was corrected.
+
+**Lesson for the evaluation (A16):** in Power BI, renaming a table or chart in the Selection pane changes its visible title. The fix was to give those items their full title text.
