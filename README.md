@@ -1,6 +1,6 @@
 ﻿# Wastewater Base Spending and Operational Outcomes
 
-**MSc Data Science project, UWE Bristol.** This project examines whether annual wastewater network-plus **base expenditure** is associated with **internal sewer flooding, sewer collapses and pollution incidents** for England's nine water and sewerage companies, 2017-18 to 2024-25, and communicates the evidence through a reproducible notebook and dashboard.
+**MSc Data Science project, UWE Bristol.** This project examines whether annual wastewater network-plus **base expenditure** is associated with **internal sewer flooding, sewer collapses and pollution incidents** for England's nine water and sewerage companies, 2017-18 to 2024-25, and communicates the evidence through a reproducible notebook and a Power BI dashboard.
 
 ## Research questions
 
@@ -25,8 +25,13 @@ Full results and explanations: [notebooks/analysis.ipynb](notebooks/analysis.ipy
 ## Repository structure
 
 ```
+dashboard/           wastewater_dashboard.pbix: the Power BI dashboard (RQ4)
+                     theme.json: accessible colour theme used by the dashboard
 data/raw/            Original Ofwat files (never edited; fingerprints in outputs/raw_file_register.csv)
 docs/                Research design, requirements analysis and UML activity diagram
+  dashboard.md               Dashboard build log, wording check (A14) and accessibility check (A15)
+  evaluation.md              Dashboard evaluation (A16, D3): number check, tasks, Nielsen heuristics
+  user_evaluation_plan.md    Plan and materials for the evaluation with 3 participants
 notebooks/           analysis.ipynb: the complete, tagged analysis (main artefact)
 outputs/             Everything the notebook produces
   company_year_dataset.csv   The single 72-row dataset used by every step
@@ -45,6 +50,40 @@ tools/               make_uml_diagram.py: redraws the UML diagram
 2. Open `notebooks/analysis.ipynb` in JupyterLab.
 3. Run **Kernel → Restart Kernel and Run All Cells**. The notebook reads only `data/raw/` and writes only to `outputs/`.
 4. Run it a **second time**: check C10 confirms every output is reproduced byte for byte (UML decision D2).
+5. To update the dashboard after a re-run, open the `.pbix` file and click **Home → Refresh** (see below).
+
+## Dashboard
+
+[dashboard/wastewater_dashboard.pbix](dashboard/wastewater_dashboard.pbix) presents the notebook's results for an informed non-specialist (RQ4, Obj5). It only **displays** the tables in `outputs/` and never recalculates them, so every number matches the notebook (R10).
+
+| Page | Answers | Shows |
+|---|---|---|
+| Home | RQ4 | What the dashboard asks, one key message per research question, and the limits of the evidence |
+| RQ1 Trends | RQ1 | Each measure by year, one panel per company, with a measure picker |
+| RQ2 Links | RQ2 | The difference in each outcome for 10% more spending, with its 95% range and a zero line |
+| RQ3 Checks | RQ3 | The same charts with each sensitivity check beside the main result |
+| Definitions | Obj1, Obj6 | Data dictionary and the 11 data-quality checks |
+
+**How to open it**
+1. Install **Power BI Desktop** (free, Windows only) from Microsoft.
+2. Open `dashboard/wastewater_dashboard.pbix`. It opens on the Home page.
+3. In Power BI Desktop, hold **Ctrl** and click a page button to change page, or use the page tabs at the bottom. In a published report, a plain click works.
+4. The data is loaded from `outputs/dashboard/` and `outputs/`. The file paths are saved inside the `.pbix`. If the project folder has moved, **Refresh** reports that a file cannot be found. To fix it, use **Transform data → Data source settings → Change source** and point each file to its copy in the moved folder.
+
+**Design and checks**
+- Every page carries a traceability tag (for example `RQ2 · Obj3 · R06–R08 · A13`) and an explanation of how to read it.
+- Association language only; every estimate is shown with its 95% range (R14, checked in A14).
+- Accessible: WCAG AA contrast, alt text on every visual, logical tab order, colour never the only signal, and full keyboard use (R15, checked in A15).
+- Full build details, with every design decision and fix: [docs/dashboard.md](docs/dashboard.md).
+
+## Evaluation
+
+The dashboard was evaluated by the researcher (R16, UML A16 and D3); details are in [docs/evaluation.md](docs/evaluation.md).
+
+- **Number check:** all 343 exported values and 30 chart values match the notebook. A 0.01 double-rounding error in three values was found and fixed.
+- **Task scenarios:** 7 cognitive-walkthrough tasks; 6 completed easily and 1 with difficulty. The 3 minor issues were fixed and re-checked.
+- **Nielsen's ten heuristics:** the highest remaining severity is 1 (cosmetic).
+- **With participants:** an in-person evaluation with 3 informed non-specialists (think-aloud tasks and the System Usability Scale) is planned in [docs/user_evaluation_plan.md](docs/user_evaluation_plan.md). It was approved by the supervisor.
 
 ## Traceability
 
