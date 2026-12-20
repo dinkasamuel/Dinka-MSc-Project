@@ -8,11 +8,11 @@ This plan adds a small evaluation **with participants** to the researcher-led ev
 
 | Item | Status |
 |---|---|
-| Supervisor approval | Obtained (20 December 2026) |
-| University ethics | **To confirm with the supervisor before recruiting:** whether the low-risk form at faculty or module level is needed, and its reference number |
-| Change to the requirements | R16 says "researcher only, no participants". Once approved, update the R16 note in [requirements.md](requirements.md) to add this participant evaluation |
+| Supervisor approval | Obtained (8 December 2026) |
+| University ethics | No further form needed (confirmed by the supervisor): covered by the ethics form the supervisor signed at the start of the project |
+| Change to the requirements | Done (20 December 2026): R16 in [requirements.md](requirements.md) now includes this evaluation as part (b), a "Should" |
 
-No participant is contacted until every row above is complete.
+Participants are still given the information sheet and sign the consent form (section 6) before taking part.
 
 ## 2. Participants
 
@@ -72,11 +72,11 @@ Give one task at a time, printed on a card. Answers are on the researcher's copy
 >
 > **What will be recorded?** Only written notes: which tasks were completed, how long they took, and what you said about the dashboard. No audio, video, screen recording or photos. Your name is not written on any notes; you are recorded as P1, P2 or P3.
 >
-> **Do I have to take part?** No. You can stop at any time without giving a reason. You can withdraw your answers until [date: two weeks after the session], after which they are combined into the results.
+> **Do I have to take part?** No. You can stop at any time without giving a reason. You can withdraw your answers until date: 7 January 2027, after which they are combined into the results.
 >
 > **How is the data kept?** Anonymous notes are stored on the researcher's password-protected university OneDrive and deleted after the dissertation is marked. Consent forms are kept separately from the notes.
 >
-> **Contact:** [researcher's university email]. Supervisor: [supervisor's name and email].
+> **Contact:** the researcher's university email, and the supervisor's name and email, are given on the printed sheet.
 
 **Consent form** (tick each box)
 

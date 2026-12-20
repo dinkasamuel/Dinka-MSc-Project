@@ -39,7 +39,7 @@ Requirements are either **functional** (what the artefact does) or **non-functio
 | R13 | The notebook runs top to bottom from the raw data, and re-running gives identical results | Anyone can reproduce the work | Obj6 | All | Must | R01 | Two runs produce identical outputs | A12, D2 |
 | R14 | Use association language only (no causal claims), and show uncertainty beside every estimate | Do not overstate the findings | G3, Obj5 | RQ2–RQ4 | Must | R07, R11 | No causal wording; no estimate without an interval | A14 |
 | R15 | Make the dashboard accessible: readable contrast, alt text, colour not the only signal | Usable by everyone | Obj5, Obj6 | RQ4 | Should | R11 | Contrast check passes; every visual has alt text | A15 |
-| R16 | Researcher-led evaluation of the dashboard: 6–8 task scenarios (cognitive walkthrough), Nielsen's ten heuristics with severity ratings, and a dashboard-versus-notebook number check; fix issues and re-check | Show how effectively it communicates, without needing participants | Obj6 | RQ4 | Must | R11, R14, R15 | Every task and heuristic recorded with result, issue, fix and re-check | A16, D3 |
+| R16 | Evaluation of the dashboard: (a) researcher-led: 6–8 task scenarios (cognitive walkthrough), Nielsen's ten heuristics with severity ratings, and a dashboard-versus-notebook number check; (b) a small evaluation with 3 participants (think-aloud tasks and the System Usability Scale), approved by the supervisor; fix issues and re-check | Show how effectively it communicates, and test the researcher's own judgement against real users | Obj6 | RQ4 | Must (a); Should (b) | R11, R14, R15 | Every task and heuristic recorded with result, issue, fix and re-check; for (b), each participant's task results and SUS score | A16, D3 |
 ## 4. Requirement dependencies
 
 An arrow **A → B** means *A must be done before B*. R07 is a key link: R08, R09 and R14 all depend on it. R12 (traceability) is cross-cutting: it applies to every requirement from R01 to R11.
@@ -67,7 +67,7 @@ flowchart TD
         R15["R15 Accessible"]
     end
     subgraph EVALUATION["Evaluation"]
-        R16["R16 Researcher-led evaluation (RQ4)"]
+        R16["R16 Evaluation: researcher-led + 3 users (RQ4)"]
     end
     R12["R12 Traceability tags<br/>(cross-cutting: applies to R01–R11)"]
 
@@ -100,7 +100,7 @@ flowchart TD
 
 - **R09, per km of sewer:** confirmed on 3 December 2026. The Ofwat cost file (`PR24CA06-WW1-FD.xlsx`, column `sewerlength`) gives sewer length for every company and year.
 - **R09, two-year lag for pollution (added 3 December 2026):** pollution is reported by calendar year under financial-year labels (for example, 2024-25 = January to December 2024). This overlaps the same-labelled financial year by nine months and the previous financial year by three months. Spending two years earlier is the only financial year that ends wholly before the pollution year, so this check gives a clean "spending came first" comparison for pollution. It is reported as a sensitivity check, not a headline result.
-- **R16 (evaluation):** the dashboard is evaluated by the researcher only, with no participants, so no further ethics review is needed (the current ethics declaration covers public data only). Self-evaluation bias is reported as a limitation. A user test with participants is out of scope for now.
+- **R16 (evaluation), updated 20 December 2026:** the dashboard was first evaluated by the researcher only (part a, done; see [evaluation.md](evaluation.md)). Self-evaluation bias is a limitation of part a, so part (b) adds 3 participants to test it; see [user_evaluation_plan.md](user_evaluation_plan.md). The supervisor approved part (b) on 8 December 2026 and confirmed that no further ethics form is needed: it is covered by the ethics form the supervisor signed at the start of the project. Part (b) is a "Should": if it cannot be run in time, part (a) still meets R16, and the self-evaluation bias is reported as a limitation.
 
 ## References
 
