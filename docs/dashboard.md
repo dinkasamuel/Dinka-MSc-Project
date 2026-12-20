@@ -233,8 +233,10 @@ Design choices:
 | Outcome | Difference | 95% range |
 |---|---|---|
 | Internal sewer flooding | 0.06 | -0.29 to 0.41 |
-| Sewer collapses | -0.22 | -1.58 to 1.14 |
+| Sewer collapses | -0.22 | -1.57 to 1.14 |
 | Pollution incidents | 0.84 | -4.97 to 6.66 |
+
+*Corrected 20 December 2026: three values in the tables above were 0.01 out because of double rounding (export to 3 decimals, then display to 2). This was found by the A16 number check and fixed; see [evaluation.md](evaluation.md), issue N1.*
 
 **Correction (20 December 2026):** to match the RQ3 page (Nielsen #4), the three charts were made 460 high, the result box moved to y 776, and the estimate labels given a white background so the bar no longer runs through the numbers.
 
@@ -274,10 +276,12 @@ Design choices:
 
 | Check | Flooding | Collapses | Pollution |
 |---|---|---|---|
-| Main: spending per property, same year | 0.06 (-0.29 to 0.41) | -0.22 (-1.58 to 1.14) | 0.84 (-4.97 to 6.66) |
-| Scaling: spending per km of sewer | 0.06 (-0.28 to 0.40) | -0.20 (-1.53 to 1.14) | 0.79 (-4.58 to 6.16) |
-| Timing: spending one year earlier | -0.12 (-0.47 to 0.24) | -0.12 (-1.04 to 0.79) | -2.12 (-4.83 to 0.59) |
+| Main: spending per property, same year | 0.06 (-0.29 to 0.41) | -0.22 (-1.57 to 1.14) | 0.84 (-4.97 to 6.66) |
+| Scaling: spending per km of sewer | 0.06 (-0.27 to 0.40) | -0.20 (-1.53 to 1.14) | 0.79 (-4.58 to 6.16) |
+| Timing: spending one year earlier | -0.11 (-0.47 to 0.24) | -0.12 (-1.04 to 0.79) | -2.12 (-4.83 to 0.59) |
 | Timing: spending two years earlier | — | — | -0.07 (-3.36 to 3.22) |
+
+*Corrected 20 December 2026: three values in the tables above were 0.01 out because of double rounding (export to 3 decimals, then display to 2). This was found by the A16 number check and fixed; see [evaluation.md](evaluation.md), issue N1.*
 
 **Done (20 December 2026):** the RQ2 chart labels were given the same white background, so both pages match.
 

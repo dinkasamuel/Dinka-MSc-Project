@@ -1,76 +1,76 @@
 company_code,company_name,reporting_year,year_start,value,company_label,measure,unit,better_direction,period
-ANH,Anglian Water,2017-18,2017,128.15,ANH - Anglian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-ANH,Anglian Water,2018-19,2018,127.122,ANH - Anglian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-ANH,Anglian Water,2019-20,2019,131.05,ANH - Anglian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-ANH,Anglian Water,2020-21,2020,121.232,ANH - Anglian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-ANH,Anglian Water,2021-22,2021,122.465,ANH - Anglian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-ANH,Anglian Water,2022-23,2022,136.675,ANH - Anglian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-ANH,Anglian Water,2023-24,2023,143.193,ANH - Anglian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-ANH,Anglian Water,2024-25,2024,157.115,ANH - Anglian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-NES,Northumbrian Water,2017-18,2017,127.191,NES - Northumbrian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-NES,Northumbrian Water,2018-19,2018,125.823,NES - Northumbrian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-NES,Northumbrian Water,2019-20,2019,119.492,NES - Northumbrian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-NES,Northumbrian Water,2020-21,2020,129.084,NES - Northumbrian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-NES,Northumbrian Water,2021-22,2021,129.113,NES - Northumbrian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-NES,Northumbrian Water,2022-23,2022,126.44,NES - Northumbrian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-NES,Northumbrian Water,2023-24,2023,134.334,NES - Northumbrian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-NES,Northumbrian Water,2024-25,2024,151.711,NES - Northumbrian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-SRN,Southern Water,2017-18,2017,174.722,SRN - Southern Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-SRN,Southern Water,2018-19,2018,159.444,SRN - Southern Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-SRN,Southern Water,2019-20,2019,188.408,SRN - Southern Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-SRN,Southern Water,2020-21,2020,159.363,SRN - Southern Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-SRN,Southern Water,2021-22,2021,217.779,SRN - Southern Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-SRN,Southern Water,2022-23,2022,247.266,SRN - Southern Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-SRN,Southern Water,2023-24,2023,252.662,SRN - Southern Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-SRN,Southern Water,2024-25,2024,231.283,SRN - Southern Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-SVE,Severn Trent Water,2017-18,2017,101.122,SVE - Severn Trent Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-SVE,Severn Trent Water,2018-19,2018,97.245,SVE - Severn Trent Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-SVE,Severn Trent Water,2019-20,2019,103.741,SVE - Severn Trent Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-SVE,Severn Trent Water,2020-21,2020,101.172,SVE - Severn Trent Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-SVE,Severn Trent Water,2021-22,2021,112.097,SVE - Severn Trent Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-SVE,Severn Trent Water,2022-23,2022,107.964,SVE - Severn Trent Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-SVE,Severn Trent Water,2023-24,2023,132.542,SVE - Severn Trent Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-SVE,Severn Trent Water,2024-25,2024,115.334,SVE - Severn Trent Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-SWB,South West Water,2017-18,2017,174.307,SWB - South West Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-SWB,South West Water,2018-19,2018,166.561,SWB - South West Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-SWB,South West Water,2019-20,2019,157.417,SWB - South West Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-SWB,South West Water,2020-21,2020,176.957,SWB - South West Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-SWB,South West Water,2021-22,2021,210.84,SWB - South West Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-SWB,South West Water,2022-23,2022,240.118,SWB - South West Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-SWB,South West Water,2023-24,2023,273.929,SWB - South West Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-SWB,South West Water,2024-25,2024,273.496,SWB - South West Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-TMS,Thames Water,2017-18,2017,113.675,TMS - Thames Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-TMS,Thames Water,2018-19,2018,120.635,TMS - Thames Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-TMS,Thames Water,2019-20,2019,112.267,TMS - Thames Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-TMS,Thames Water,2020-21,2020,110.639,TMS - Thames Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-TMS,Thames Water,2021-22,2021,125.804,TMS - Thames Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-TMS,Thames Water,2022-23,2022,126.167,TMS - Thames Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-TMS,Thames Water,2023-24,2023,142.27,TMS - Thames Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-TMS,Thames Water,2024-25,2024,167.26,TMS - Thames Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-UUW,United Utilities,2017-18,2017,146.994,UUW - United Utilities,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-UUW,United Utilities,2018-19,2018,123.962,UUW - United Utilities,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-UUW,United Utilities,2019-20,2019,125.948,UUW - United Utilities,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-UUW,United Utilities,2020-21,2020,134.82,UUW - United Utilities,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-UUW,United Utilities,2021-22,2021,132.909,UUW - United Utilities,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-UUW,United Utilities,2022-23,2022,128.872,UUW - United Utilities,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-UUW,United Utilities,2023-24,2023,155.719,UUW - United Utilities,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-UUW,United Utilities,2024-25,2024,155.77,UUW - United Utilities,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-WSX,Wessex Water,2017-18,2017,133.197,WSX - Wessex Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-WSX,Wessex Water,2018-19,2018,130.477,WSX - Wessex Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-WSX,Wessex Water,2019-20,2019,131.761,WSX - Wessex Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-WSX,Wessex Water,2020-21,2020,133.559,WSX - Wessex Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-WSX,Wessex Water,2021-22,2021,131.58,WSX - Wessex Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-WSX,Wessex Water,2022-23,2022,131.01,WSX - Wessex Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-WSX,Wessex Water,2023-24,2023,146.328,WSX - Wessex Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-WSX,Wessex Water,2024-25,2024,156.589,WSX - Wessex Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-YKY,Yorkshire Water,2017-18,2017,121.995,YKY - Yorkshire Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-YKY,Yorkshire Water,2018-19,2018,136.405,YKY - Yorkshire Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-YKY,Yorkshire Water,2019-20,2019,131.071,YKY - Yorkshire Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-YKY,Yorkshire Water,2020-21,2020,151.299,YKY - Yorkshire Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-YKY,Yorkshire Water,2021-22,2021,147.325,YKY - Yorkshire Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-YKY,Yorkshire Water,2022-23,2022,131.174,YKY - Yorkshire Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-YKY,Yorkshire Water,2023-24,2023,157.274,YKY - Yorkshire Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
-YKY,Yorkshire Water,2024-25,2024,140.313,YKY - Yorkshire Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+ANH,Anglian Water,2017-18,2017,128.150216,ANH - Anglian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+ANH,Anglian Water,2018-19,2018,127.122441,ANH - Anglian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+ANH,Anglian Water,2019-20,2019,131.050199,ANH - Anglian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+ANH,Anglian Water,2020-21,2020,121.231972,ANH - Anglian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+ANH,Anglian Water,2021-22,2021,122.464586,ANH - Anglian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+ANH,Anglian Water,2022-23,2022,136.674894,ANH - Anglian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+ANH,Anglian Water,2023-24,2023,143.192618,ANH - Anglian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+ANH,Anglian Water,2024-25,2024,157.115351,ANH - Anglian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+NES,Northumbrian Water,2017-18,2017,127.190648,NES - Northumbrian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+NES,Northumbrian Water,2018-19,2018,125.823239,NES - Northumbrian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+NES,Northumbrian Water,2019-20,2019,119.492226,NES - Northumbrian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+NES,Northumbrian Water,2020-21,2020,129.084192,NES - Northumbrian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+NES,Northumbrian Water,2021-22,2021,129.112796,NES - Northumbrian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+NES,Northumbrian Water,2022-23,2022,126.440226,NES - Northumbrian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+NES,Northumbrian Water,2023-24,2023,134.333823,NES - Northumbrian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+NES,Northumbrian Water,2024-25,2024,151.711334,NES - Northumbrian Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SRN,Southern Water,2017-18,2017,174.721692,SRN - Southern Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SRN,Southern Water,2018-19,2018,159.444425,SRN - Southern Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SRN,Southern Water,2019-20,2019,188.407694,SRN - Southern Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SRN,Southern Water,2020-21,2020,159.362986,SRN - Southern Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SRN,Southern Water,2021-22,2021,217.779407,SRN - Southern Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SRN,Southern Water,2022-23,2022,247.266099,SRN - Southern Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SRN,Southern Water,2023-24,2023,252.661726,SRN - Southern Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SRN,Southern Water,2024-25,2024,231.282869,SRN - Southern Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SVE,Severn Trent Water,2017-18,2017,101.122382,SVE - Severn Trent Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SVE,Severn Trent Water,2018-19,2018,97.245039,SVE - Severn Trent Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SVE,Severn Trent Water,2019-20,2019,103.741121,SVE - Severn Trent Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SVE,Severn Trent Water,2020-21,2020,101.171543,SVE - Severn Trent Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SVE,Severn Trent Water,2021-22,2021,112.097022,SVE - Severn Trent Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SVE,Severn Trent Water,2022-23,2022,107.964014,SVE - Severn Trent Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SVE,Severn Trent Water,2023-24,2023,132.542004,SVE - Severn Trent Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SVE,Severn Trent Water,2024-25,2024,115.333779,SVE - Severn Trent Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SWB,South West Water,2017-18,2017,174.306757,SWB - South West Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SWB,South West Water,2018-19,2018,166.561023,SWB - South West Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SWB,South West Water,2019-20,2019,157.416637,SWB - South West Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SWB,South West Water,2020-21,2020,176.956978,SWB - South West Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SWB,South West Water,2021-22,2021,210.840174,SWB - South West Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SWB,South West Water,2022-23,2022,240.118149,SWB - South West Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SWB,South West Water,2023-24,2023,273.928855,SWB - South West Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+SWB,South West Water,2024-25,2024,273.495605,SWB - South West Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+TMS,Thames Water,2017-18,2017,113.675307,TMS - Thames Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+TMS,Thames Water,2018-19,2018,120.634573,TMS - Thames Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+TMS,Thames Water,2019-20,2019,112.266918,TMS - Thames Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+TMS,Thames Water,2020-21,2020,110.638697,TMS - Thames Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+TMS,Thames Water,2021-22,2021,125.803941,TMS - Thames Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+TMS,Thames Water,2022-23,2022,126.166554,TMS - Thames Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+TMS,Thames Water,2023-24,2023,142.270469,TMS - Thames Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+TMS,Thames Water,2024-25,2024,167.259816,TMS - Thames Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+UUW,United Utilities,2017-18,2017,146.993933,UUW - United Utilities,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+UUW,United Utilities,2018-19,2018,123.961786,UUW - United Utilities,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+UUW,United Utilities,2019-20,2019,125.948037,UUW - United Utilities,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+UUW,United Utilities,2020-21,2020,134.820311,UUW - United Utilities,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+UUW,United Utilities,2021-22,2021,132.90906,UUW - United Utilities,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+UUW,United Utilities,2022-23,2022,128.8718,UUW - United Utilities,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+UUW,United Utilities,2023-24,2023,155.719243,UUW - United Utilities,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+UUW,United Utilities,2024-25,2024,155.770108,UUW - United Utilities,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+WSX,Wessex Water,2017-18,2017,133.197137,WSX - Wessex Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+WSX,Wessex Water,2018-19,2018,130.477049,WSX - Wessex Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+WSX,Wessex Water,2019-20,2019,131.7605,WSX - Wessex Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+WSX,Wessex Water,2020-21,2020,133.558552,WSX - Wessex Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+WSX,Wessex Water,2021-22,2021,131.580394,WSX - Wessex Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+WSX,Wessex Water,2022-23,2022,131.009756,WSX - Wessex Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+WSX,Wessex Water,2023-24,2023,146.328044,WSX - Wessex Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+WSX,Wessex Water,2024-25,2024,156.588852,WSX - Wessex Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+YKY,Yorkshire Water,2017-18,2017,121.994535,YKY - Yorkshire Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+YKY,Yorkshire Water,2018-19,2018,136.405453,YKY - Yorkshire Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+YKY,Yorkshire Water,2019-20,2019,131.071258,YKY - Yorkshire Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+YKY,Yorkshire Water,2020-21,2020,151.299171,YKY - Yorkshire Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+YKY,Yorkshire Water,2021-22,2021,147.32468,YKY - Yorkshire Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+YKY,Yorkshire Water,2022-23,2022,131.173757,YKY - Yorkshire Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+YKY,Yorkshire Water,2023-24,2023,157.273607,YKY - Yorkshire Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
+YKY,Yorkshire Water,2024-25,2024,140.312831,YKY - Yorkshire Water,Base spending per property,"GBP per property, 2022-23 prices",No direction,Financial year
 ANH,Anglian Water,2017-18,2017,1.32,ANH - Anglian Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
 ANH,Anglian Water,2018-19,2018,0.93,ANH - Anglian Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
 ANH,Anglian Water,2019-20,2019,1.06,ANH - Anglian Water,Internal sewer flooding,"incidents per 10,000 connections",Lower is better,Financial year
