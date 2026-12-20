@@ -236,6 +236,8 @@ Design choices:
 | Sewer collapses | -0.22 | -1.58 to 1.14 |
 | Pollution incidents | 0.84 | -4.97 to 6.66 |
 
+**Correction (20 December 2026):** to match the RQ3 page (Nielsen #4), the three charts were made 460 high, the result box moved to y 776, and the estimate labels given a white background so the bar no longer runs through the numbers.
+
 **To test in the evaluation (A16):** reach and read every chart using only the keyboard. **To do:** shorten the Home page text.
 
 ### Step 6: RQ3 Checks page
@@ -277,7 +279,7 @@ Design choices:
 | Timing: spending one year earlier | -0.12 (-0.47 to 0.24) | -0.12 (-1.04 to 0.79) | -2.12 (-4.83 to 0.59) |
 | Timing: spending two years earlier | — | — | -0.07 (-3.36 to 3.22) |
 
-**To do:** give the RQ2 chart labels the same white background, so both pages match.
+**Done (20 December 2026):** the RQ2 chart labels were given the same white background, so both pages match.
 
 ### Step 7: Definitions page
 
