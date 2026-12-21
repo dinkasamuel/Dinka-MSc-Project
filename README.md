@@ -28,7 +28,9 @@ Full results and explanations: [notebooks/analysis.ipynb](notebooks/analysis.ipy
 dashboard/           wastewater_dashboard.pbix: the Power BI dashboard (RQ4)
                      theme.json: accessible colour theme used by the dashboard
 data/raw/            Original Ofwat files (never edited; fingerprints in outputs/raw_file_register.csv)
-docs/                Research design, requirements analysis and UML activity diagram
+docs/                Research design, requirements analysis and UML diagrams
+  uml.md                     UML activity diagram
+  uml_class_sequence.md      UML class diagram and three sequence diagrams
   dashboard.md               Dashboard build log, wording check (A14) and accessibility check (A15)
   evaluation.md              Dashboard evaluation (A16, D3): number check, tasks, Nielsen heuristics
   user_evaluation_plan.md    Plan and materials for the evaluation with 3 participants
@@ -41,7 +43,8 @@ outputs/             Everything the notebook produces
   figures/                   Charts
   dashboard/                 Plain-language tables for the Power BI dashboard
   reproducibility_manifest.csv  Output fingerprints used by the reproducibility check
-tools/               make_uml_diagram.py: redraws the UML diagram
+tools/               make_uml_diagram.py: redraws the UML activity diagram
+                     make_class_sequence_diagrams.py: redraws the class and sequence diagrams
 ```
 
 ## How to run

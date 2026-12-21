@@ -6,6 +6,8 @@ This diagram models the artefact as one process, from raw data to evaluation. Ev
 
 *Regenerate with:* `python tools/make_uml_diagram.py`
 
+The class and sequence diagrams (supervisor request) are in [uml_class_sequence.md](uml_class_sequence.md).
+
 ## ID key
 
 | Prefix | Means | Example | Defined in |
